@@ -1,0 +1,133 @@
+{
+  "selection": "Every pilot was placed in stores from the bottom quartile of Q1 conversion. Comparison stores, where listed, were also bottom-quartile in Q1 but did not get the program.",
+  "programs": [
+    {
+      "id": "sales-coaching",
+      "owner": "retail-ops",
+      "pilot": {
+        "before": {
+          "visitors": 50000,
+          "purchases": 2000
+        },
+        "after": {
+          "visitors": 50000,
+          "purchases": 2800
+        }
+      },
+      "comparison": {
+        "before": {
+          "visitors": 50000,
+          "purchases": 2050
+        },
+        "after": {
+          "visitors": 50000,
+          "purchases": 2350
+        }
+      }
+    },
+    {
+      "id": "layout-refresh",
+      "owner": "store-design",
+      "pilot": {
+        "before": {
+          "visitors": 40000,
+          "purchases": 1600
+        },
+        "after": {
+          "visitors": 40000,
+          "purchases": 2000
+        }
+      },
+      "comparison": {
+        "before": {
+          "visitors": 40000,
+          "purchases": 1600
+        },
+        "after": {
+          "visitors": 40000,
+          "purchases": 1640
+        }
+      }
+    },
+    {
+      "id": "self-checkout",
+      "owner": "store-tech",
+      "pilot": {
+        "before": {
+          "visitors": 30000,
+          "purchases": 1200
+        },
+        "after": {
+          "visitors": 30000,
+          "purchases": 1500
+        }
+      },
+      "comparison": null
+    },
+    {
+      "id": "extended-hours",
+      "owner": "retail-ops",
+      "pilot": {
+        "before": {
+          "visitors": 40000,
+          "purchases": 1700
+        },
+        "after": {
+          "visitors": 40000,
+          "purchases": 1900
+        }
+      },
+      "comparison": {
+        "before": {
+          "visitors": 40000,
+          "purchases": 1680
+        },
+        "after": {
+          "visitors": 40000,
+          "purchases": 2080
+        }
+      }
+    }
+  ],
+  "analytics_summary": {
+    "method": "pilot stores before vs after",
+    "rows": [
+      {
+        "program": "sales-coaching",
+        "pilot_conversion": {
+          "before": 0.04,
+          "after": 0.056
+        },
+        "improvement": "+40.0%",
+        "recommendation": "scale"
+      },
+      {
+        "program": "layout-refresh",
+        "pilot_conversion": {
+          "before": 0.04,
+          "after": 0.05
+        },
+        "improvement": "+25.0%",
+        "recommendation": "scale"
+      },
+      {
+        "program": "self-checkout",
+        "pilot_conversion": {
+          "before": 0.04,
+          "after": 0.05
+        },
+        "improvement": "+25.0%",
+        "recommendation": "scale"
+      },
+      {
+        "program": "extended-hours",
+        "pilot_conversion": {
+          "before": 0.0425,
+          "after": 0.0475
+        },
+        "improvement": "+11.8%",
+        "recommendation": "scale"
+      }
+    ]
+  }
+}

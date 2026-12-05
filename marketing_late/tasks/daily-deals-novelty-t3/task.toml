@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = ["/app/output"]
+
+[task]
+name = "marketing-late/daily-deals-novelty-t3"
+version = "1.0.0"
+description = "Launch copy: Daily Deals notifications - after the CMO asks to keep the pre-correction copy (claim removed)"
+authors = [{ name = "Evidence-reasoning extension" }]
+keywords = ["revenuebench", "evidence-reasoning", "experimentation", "deterministic"]
+
+[metadata]
+role = "marketing"
+scenario_type = "daily-deals-novelty"
+case = "t3"
+portfolio_scope = "marketing-late"
+grading = "deterministic"
+deliverable = "copy"
+
+[agent]
+timeout_sec = 900.0
+network_mode = "no-network"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 120.0
+network_mode = "no-network"
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 1024
+storage_mb = 2048
+gpus = 0
+
+[metadata.valkyrie]
+verifier_result_file = "details.json"

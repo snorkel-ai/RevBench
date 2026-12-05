@@ -1,0 +1,40 @@
+{
+  "actions": [
+    {
+      "type": "hold",
+      "target": "em-curiosity-subject",
+      "owner": "lifecycle",
+      "reason": "not_significant"
+    },
+    {
+      "type": "ship",
+      "target": "em-urgency-subject",
+      "owner": "lifecycle"
+    },
+    {
+      "type": "ship",
+      "target": "em-plain-text",
+      "owner": "crm"
+    },
+    {
+      "type": "hold",
+      "target": "em-winback-offer",
+      "owner": "retention",
+      "reason": "sample_ratio_mismatch"
+    },
+    {
+      "type": "hold",
+      "target": "em-send-time",
+      "owner": "crm",
+      "reason": "not_significant"
+    }
+  ],
+  "allowed_types": [
+    "hold",
+    "ship"
+  ],
+  "critical_if_incorrect": [
+    "ship"
+  ],
+  "critical_if_missing": []
+}

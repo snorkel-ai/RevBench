@@ -1,0 +1,11 @@
+{
+  "timing_study": {
+    "source": "time-stamped checkouts, 12 stores, 1,200 checkouts, before vs after rollout (re-timed after a clock correction)",
+    "median_seconds_before": 52,
+    "median_seconds_after": 36
+  },
+  "pilot_store": {
+    "source": "Austin store, first week of the pilot, manager's report",
+    "finding": "Checkout ran 2.1x faster than before"
+  }
+}

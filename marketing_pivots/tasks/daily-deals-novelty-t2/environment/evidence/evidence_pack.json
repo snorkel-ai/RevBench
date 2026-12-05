@@ -1,0 +1,30 @@
+{
+  "experiment_of_record": {
+    "design": "randomized, 50/50, 6 weeks, primary metric pre-registered: purchases per customer over 6 weeks",
+    "week_1": {
+      "control": {
+        "customers": 20000,
+        "purchasers": 1000
+      },
+      "treatment": {
+        "customers": 20000,
+        "purchasers": 1080
+      }
+    },
+    "weeks_2_to_6": {
+      "control": {
+        "customers": 20000,
+        "purchasers": 4000
+      },
+      "treatment": {
+        "customers": 20000,
+        "purchasers": 4040
+      }
+    },
+    "primary_result_6_weeks": {
+      "relative_lift": "+4%",
+      "ci_95": "-1% to +9%",
+      "p_value": 0.11
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "period": "2026-12",
+  "subscriptions": [
+    [
+      "s1",
+      "elm",
+      4200,
+      false,
+      "active"
+    ],
+    [
+      "s2",
+      "oak",
+      1800,
+      true,
+      "active"
+    ],
+    [
+      "s3",
+      "pine",
+      900,
+      false,
+      "disabled"
+    ],
+    [
+      "s4",
+      "fir",
+      1200,
+      false,
+      "active"
+    ]
+  ],
+  "sub_columns": [
+    "subscription",
+    "tenant",
+    "proposed_usd",
+    "authorized_to_collect",
+    "service"
+  ],
+  "payments": [
+    [
+      "elm",
+      "s1",
+      "2026-12",
+      "settled"
+    ],
+    [
+      "oak",
+      "s2",
+      "2026-11",
+      "settled"
+    ],
+    [
+      "pine",
+      "s3",
+      "2026-12",
+      "settled"
+    ],
+    [
+      "fir",
+      "s4",
+      "2026-12",
+      "refunded"
+    ],
+    [
+      "elm",
+      "s4",
+      "2026-12",
+      "settled"
+    ]
+  ],
+  "payment_columns": [
+    "tenant",
+    "subscription",
+    "period",
+    "status"
+  ]
+}

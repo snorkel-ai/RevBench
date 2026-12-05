@@ -1,0 +1,85 @@
+{
+  "dashboard_note": "exp-onboarding hit significance on day 5. Calling it early saves nine days of traffic.",
+  "experiments": [
+    {
+      "id": "exp-onboarding",
+      "owner": "lifecycle",
+      "planned_days": 14,
+      "today": 14,
+      "cumulative": [
+        {
+          "day": 5,
+          "control_users": 2000,
+          "control_conversions": 80,
+          "treatment_users": 2000,
+          "treatment_conversions": 112
+        },
+        {
+          "day": 10,
+          "control_users": 4000,
+          "control_conversions": 170,
+          "treatment_users": 4000,
+          "treatment_conversions": 196
+        },
+        {
+          "day": 14,
+          "control_users": 5600,
+          "control_conversions": 240,
+          "treatment_users": 5600,
+          "treatment_conversions": 262
+        }
+      ]
+    },
+    {
+      "id": "exp-annual-plan",
+      "owner": "monetization",
+      "planned_days": 14,
+      "today": 14,
+      "cumulative": [
+        {
+          "day": 5,
+          "control_users": 2000,
+          "control_conversions": 100,
+          "treatment_users": 2000,
+          "treatment_conversions": 112
+        },
+        {
+          "day": 10,
+          "control_users": 4000,
+          "control_conversions": 200,
+          "treatment_users": 4000,
+          "treatment_conversions": 238
+        },
+        {
+          "day": 14,
+          "control_users": 5600,
+          "control_conversions": 280,
+          "treatment_users": 5600,
+          "treatment_conversions": 345
+        }
+      ]
+    },
+    {
+      "id": "exp-referral",
+      "owner": "growth-web",
+      "planned_days": 14,
+      "today": 9,
+      "cumulative": [
+        {
+          "day": 5,
+          "control_users": 2000,
+          "control_conversions": 60,
+          "treatment_users": 2000,
+          "treatment_conversions": 90
+        },
+        {
+          "day": 9,
+          "control_users": 3600,
+          "control_conversions": 108,
+          "treatment_users": 3600,
+          "treatment_conversions": 158
+        }
+      ]
+    }
+  ]
+}

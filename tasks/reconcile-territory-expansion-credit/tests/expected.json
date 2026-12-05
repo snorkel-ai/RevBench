@@ -1,0 +1,49 @@
+{
+  "actions": [
+    {
+      "type": "book_total",
+      "target": "2026-Q4",
+      "booked_usd": 160000
+    },
+    {
+      "type": "handoff",
+      "target": "ord-d",
+      "owner": "den"
+    },
+    {
+      "type": "handoff",
+      "target": "ord-p",
+      "owner": "phx"
+    },
+    {
+      "type": "handoff",
+      "target": "ord-c",
+      "owner": "chi"
+    },
+    {
+      "type": "credit",
+      "target": "chi",
+      "commission_usd": 5000
+    },
+    {
+      "type": "credit",
+      "target": "den",
+      "commission_usd": 3000
+    },
+    {
+      "type": "credit",
+      "target": "phx",
+      "commission_usd": 4000
+    }
+  ],
+  "allowed_types": [
+    "book_total",
+    "handoff",
+    "credit"
+  ],
+  "critical_if_incorrect": [
+    "book_total",
+    "credit"
+  ],
+  "critical_if_missing": []
+}

@@ -1,0 +1,25 @@
+{
+  "experiment_of_record": {
+    "design": "randomized, 50/50, 30 days, primary metric pre-registered: checkout conversion",
+    "primary_metric": {
+      "control": {
+        "sessions": 28000,
+        "purchases": 1120
+      },
+      "treatment": {
+        "sessions": 28000,
+        "purchases": 1200
+      }
+    },
+    "secondary_metrics": {
+      "average_order_value_usd": {
+        "control": 62.1,
+        "treatment": 65.8,
+        "relative_difference": "+6.0%",
+        "ci_95": "-2.1% to +14.1%",
+        "p_value": 0.19
+      }
+    },
+    "status": "complete, sample ratio check passed"
+  }
+}

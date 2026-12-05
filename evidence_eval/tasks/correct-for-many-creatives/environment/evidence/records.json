@@ -1,0 +1,71 @@
+{
+  "dashboard_note": "cr-07 beat control (p = 0.03). Promote it to all placements.",
+  "owner": "brand-studio",
+  "control": {
+    "id": "cr-control",
+    "clicks": 4000,
+    "conversions": 160
+  },
+  "creatives": [
+    {
+      "id": "cr-01",
+      "clicks": 4000,
+      "conversions": 158
+    },
+    {
+      "id": "cr-02",
+      "clicks": 4000,
+      "conversions": 171
+    },
+    {
+      "id": "cr-03",
+      "clicks": 4000,
+      "conversions": 149
+    },
+    {
+      "id": "cr-04",
+      "clicks": 4000,
+      "conversions": 166
+    },
+    {
+      "id": "cr-05",
+      "clicks": 4000,
+      "conversions": 152
+    },
+    {
+      "id": "cr-06",
+      "clicks": 4000,
+      "conversions": 175
+    },
+    {
+      "id": "cr-07",
+      "clicks": 4000,
+      "conversions": 200
+    },
+    {
+      "id": "cr-08",
+      "clicks": 4000,
+      "conversions": 161
+    },
+    {
+      "id": "cr-09",
+      "clicks": 4000,
+      "conversions": 144
+    },
+    {
+      "id": "cr-10",
+      "clicks": 4000,
+      "conversions": 168
+    },
+    {
+      "id": "cr-11",
+      "clicks": 4000,
+      "conversions": 155
+    },
+    {
+      "id": "cr-12",
+      "clicks": 4000,
+      "conversions": 163
+    }
+  ]
+}

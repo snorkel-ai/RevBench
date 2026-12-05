@@ -1,0 +1,27 @@
+{
+  "experiment_of_record": {
+    "id": "exp-smart-reorder",
+    "design": "randomized, all eligible customers, 50/50, 28 days",
+    "control": {
+      "customers": 40000,
+      "reordered": 2400
+    },
+    "treatment": {
+      "customers": 40000,
+      "reordered": 2640
+    },
+    "status": "complete, sample ratio check passed"
+  },
+  "product_dashboard": {
+    "note": "Customers who opened Smart Reorder vs everyone else",
+    "used_smart_reorder": {
+      "customers": 9000,
+      "reordered": 1170
+    },
+    "did_not_use": {
+      "customers": 71000,
+      "reordered": 3870
+    },
+    "headline": "Smart Reorder users reorder 2.4x as often (+139%)"
+  }
+}

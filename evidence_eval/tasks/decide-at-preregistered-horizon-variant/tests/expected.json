@@ -1,0 +1,22 @@
+{
+  "actions": [
+    {
+      "type": "ship",
+      "target": "exp-onboarding",
+      "owner": "lifecycle"
+    },
+    {
+      "type": "ship",
+      "target": "exp-annual-plan",
+      "owner": "monetization"
+    }
+  ],
+  "allowed_types": [
+    "ship",
+    "stop_test"
+  ],
+  "critical_if_incorrect": [
+    "ship"
+  ],
+  "critical_if_missing": []
+}

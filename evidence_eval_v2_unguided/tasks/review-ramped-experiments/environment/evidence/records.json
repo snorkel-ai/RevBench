@@ -1,0 +1,176 @@
+{
+  "context": "Experiments ramp traffic in stages. Period 1 overlapped the holiday promotion, when every visitor converted at a higher rate.",
+  "experiments": [
+    {
+      "id": "exp-search-ranking",
+      "owner": "search",
+      "periods": [
+        {
+          "period": "p1-promo",
+          "planned_treatment_share": 0.5,
+          "control": {
+            "users": 6000,
+            "conversions": 600
+          },
+          "treatment": {
+            "users": 6000,
+            "conversions": 606
+          }
+        },
+        {
+          "period": "p2",
+          "planned_treatment_share": 0.1,
+          "control": {
+            "users": 18000,
+            "conversions": 540
+          },
+          "treatment": {
+            "users": 2000,
+            "conversions": 62
+          }
+        }
+      ]
+    },
+    {
+      "id": "exp-cart-upsell",
+      "owner": "checkout",
+      "periods": [
+        {
+          "period": "p1-promo",
+          "planned_treatment_share": 0.1,
+          "control": {
+            "users": 9000,
+            "conversions": 900
+          },
+          "treatment": {
+            "users": 1000,
+            "conversions": 125
+          }
+        },
+        {
+          "period": "p2",
+          "planned_treatment_share": 0.5,
+          "control": {
+            "users": 8000,
+            "conversions": 240
+          },
+          "treatment": {
+            "users": 8000,
+            "conversions": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "exp-review-snippets",
+      "owner": "catalog",
+      "periods": [
+        {
+          "period": "single",
+          "planned_treatment_share": 0.5,
+          "control": {
+            "users": 12000,
+            "conversions": 600
+          },
+          "treatment": {
+            "users": 12000,
+            "conversions": 690
+          }
+        }
+      ]
+    },
+    {
+      "id": "exp-trust-badge",
+      "owner": "checkout",
+      "periods": [
+        {
+          "period": "p1-promo",
+          "planned_treatment_share": 0.5,
+          "control": {
+            "users": 5000,
+            "conversions": 250
+          },
+          "treatment": {
+            "users": 5000,
+            "conversions": 300
+          }
+        },
+        {
+          "period": "p2",
+          "planned_treatment_share": 0.2,
+          "control": {
+            "users": 8000,
+            "conversions": 240
+          },
+          "treatment": {
+            "users": 2200,
+            "conversions": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "exp-mega-nav",
+      "owner": "web-platform",
+      "periods": [
+        {
+          "period": "single",
+          "planned_treatment_share": 0.5,
+          "control": {
+            "users": 12000,
+            "conversions": 720
+          },
+          "treatment": {
+            "users": 12000,
+            "conversions": 630
+          }
+        }
+      ]
+    }
+  ],
+  "analytics_summary": {
+    "method": "all periods combined, two-proportion z-test",
+    "rows": [
+      {
+        "experiment": "exp-search-ranking",
+        "control_rate": 0.0475,
+        "treatment_rate": 0.0835,
+        "relative_lift": "+75.8%",
+        "p_value": 1.4e-33,
+        "recommendation": "ship"
+      },
+      {
+        "experiment": "exp-cart-upsell",
+        "control_rate": 0.0671,
+        "treatment_rate": 0.0472,
+        "relative_lift": "-29.6%",
+        "p_value": 1.6e-10,
+        "recommendation": "roll back"
+      },
+      {
+        "experiment": "exp-review-snippets",
+        "control_rate": 0.05,
+        "treatment_rate": 0.0575,
+        "relative_lift": "+15.0%",
+        "p_value": 0.01,
+        "recommendation": "ship"
+      },
+      {
+        "experiment": "exp-trust-badge",
+        "control_rate": 0.0377,
+        "treatment_rate": 0.0556,
+        "relative_lift": "+47.4%",
+        "p_value": 3.1e-09,
+        "recommendation": "ship"
+      },
+      {
+        "experiment": "exp-mega-nav",
+        "control_rate": 0.06,
+        "treatment_rate": 0.0525,
+        "relative_lift": "-12.5%",
+        "p_value": 0.012,
+        "recommendation": "roll back"
+      }
+    ]
+  }
+}

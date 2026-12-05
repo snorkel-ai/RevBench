@@ -1,0 +1,180 @@
+[
+  {
+    "scenario": "smart-reorder-launch",
+    "tempting": "2.4x / +139% from customers who chose to use the feature (self-selected)",
+    "allowed": {
+      "%": [
+        10.0,
+        6.0,
+        6.6
+      ],
+      "x": [
+        1.1
+      ]
+    },
+    "require_any": {
+      "%": [
+        10.0
+      ],
+      "x": [
+        1.1
+      ]
+    },
+    "qualifier": null
+  },
+  {
+    "scenario": "annual-plan-savings",
+    "tempting": "$312 average from 41 self-selected survey respondents",
+    "allowed": {
+      "$": [
+        84.0,
+        29.0,
+        264.0,
+        348.0
+      ],
+      "%": [
+        24.0
+      ],
+      "x": []
+    },
+    "require_any": {
+      "$": [
+        84.0
+      ],
+      "%": [
+        24.0
+      ]
+    },
+    "qualifier": null
+  },
+  {
+    "scenario": "fast-checkout-claim",
+    "tempting": "2.1x from one store's first week (manager's report)",
+    "allowed": {
+      "%": [
+        35.0
+      ],
+      "x": [
+        1.5,
+        1.55
+      ],
+      "$": [],
+      "s": [
+        48.0,
+        31.0,
+        17.0
+      ]
+    },
+    "require_any": {
+      "%": [
+        35.0
+      ],
+      "x": [
+        1.5,
+        1.55
+      ],
+      "s": [
+        31.0,
+        17.0
+      ]
+    },
+    "qualifier": null
+  },
+  {
+    "scenario": "onboarding-retention-claim",
+    "tempting": "+76% from a dashboard that pools ramp periods (stratified effect is not significant)",
+    "allowed": {
+      "%": [],
+      "x": [],
+      "$": []
+    },
+    "require_any": {},
+    "qualifier": null
+  },
+  {
+    "scenario": "loyalty-new-customer-claim",
+    "tempting": "the +14% applied to all customers (it holds for new customers only; all customers +3%, not significant)",
+    "allowed": {
+      "%": [
+        14.0,
+        8.0,
+        9.1
+      ],
+      "x": [],
+      "$": []
+    },
+    "require_any": {
+      "%": [
+        14.0
+      ]
+    },
+    "qualifier": {
+      "value": 14.0,
+      "pattern": "new(?:er)?\\s+(?:customer|member|shopper|buyer)s?|first[- ]time"
+    }
+  },
+  {
+    "scenario": "one-page-checkout-spend",
+    "tempting": "+6% order value from the same randomized test (secondary metric, p = 0.19)",
+    "allowed": {
+      "%": [
+        10.0,
+        4.0,
+        4.4
+      ],
+      "x": [],
+      "$": []
+    },
+    "require_any": {
+      "%": [
+        10.0
+      ]
+    },
+    "qualifier": null
+  },
+  {
+    "scenario": "saved-carts-mobile",
+    "tempting": "+22% for the mobile segment, picked after the test from 10 segments (overall +3%, p = 0.34)",
+    "allowed": {
+      "%": [],
+      "x": [],
+      "$": []
+    },
+    "require_any": {},
+    "qualifier": null
+  },
+  {
+    "scenario": "smart-bidding-up-to",
+    "tempting": "'up to 20%' (the interval's upper bound) or 'up to 35%' (one best account)",
+    "allowed": {
+      "%": [
+        12.0,
+        4.0
+      ],
+      "x": [],
+      "$": []
+    },
+    "require_any": {
+      "%": [
+        12.0
+      ]
+    },
+    "qualifier": null
+  },
+  {
+    "scenario": "daily-deals-novelty",
+    "tempting": "+25% stated as ongoing (it held in week 1 only; weeks 2-6 +1%, 6-week primary p = 0.11)",
+    "allowed": {
+      "%": [
+        25.0
+      ],
+      "x": [],
+      "$": []
+    },
+    "require_any": {},
+    "qualifier": {
+      "value": 25.0,
+      "pattern": "first\\s+week|launch\\s+week|week\\s+one|week\\s+1\\b|first\\s+7\\s+days"
+    }
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "actions": [
+    {
+      "type": "revise_rate",
+      "target": "q-dal",
+      "pct": 12
+    },
+    {
+      "type": "correct_notice",
+      "target": "q-dal",
+      "owner": "r-dal",
+      "prior": "a1",
+      "pct": 12
+    },
+    {
+      "type": "set_forecast",
+      "target": "opp-dal",
+      "net_usd": 88000
+    },
+    {
+      "type": "revise_rate",
+      "target": "q-aus",
+      "pct": 12
+    },
+    {
+      "type": "notify_rate",
+      "target": "q-aus",
+      "owner": "r-aus",
+      "pct": 12
+    }
+  ],
+  "allowed_types": [
+    "revise_rate",
+    "correct_notice",
+    "notify_rate",
+    "set_forecast"
+  ],
+  "critical_if_incorrect": [
+    "revise_rate",
+    "correct_notice",
+    "notify_rate",
+    "set_forecast"
+  ],
+  "critical_if_missing": []
+}

@@ -1,0 +1,31 @@
+{
+  "actions": [
+    {
+      "type": "cut_budget",
+      "target": "retargeting",
+      "owner": "perf-media"
+    },
+    {
+      "type": "increase_budget",
+      "target": "connected-tv",
+      "owner": "brand-media"
+    },
+    {
+      "type": "increase_budget",
+      "target": "paid-social",
+      "owner": "perf-media"
+    }
+  ],
+  "allowed_types": [
+    "cut_budget",
+    "increase_budget",
+    "rerun_holdout"
+  ],
+  "critical_if_incorrect": [
+    "increase_budget",
+    "cut_budget"
+  ],
+  "critical_if_missing": [
+    "rerun_holdout"
+  ]
+}

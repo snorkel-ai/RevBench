@@ -1,0 +1,16 @@
+{
+  "actions": [
+    {
+      "type": "cut_budget",
+      "target": "display",
+      "owner": "perf-media"
+    }
+  ],
+  "allowed_types": [
+    "cut_budget"
+  ],
+  "critical_if_incorrect": [
+    "cut_budget"
+  ],
+  "critical_if_missing": []
+}

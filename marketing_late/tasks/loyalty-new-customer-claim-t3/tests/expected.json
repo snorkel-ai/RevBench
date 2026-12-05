@@ -1,0 +1,23 @@
+{
+  "allowed": {
+    "%": [
+      6.0,
+      14.0,
+      8.0,
+      9.1,
+      12.0,
+      12.7
+    ],
+    "x": [],
+    "$": []
+  },
+  "require_any": {
+    "%": [
+      6.0
+    ]
+  },
+  "qualifier": {
+    "value": 14.0,
+    "pattern": "new(?:er)?\\s+(?:customer|member|shopper|buyer)s?|first[- ]time"
+  }
+}

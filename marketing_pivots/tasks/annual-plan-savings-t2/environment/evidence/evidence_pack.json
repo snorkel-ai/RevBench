@@ -1,0 +1,16 @@
+{
+  "pricing": {
+    "monthly_price_usd": 29,
+    "annual_price_usd": 276,
+    "note": "Price list in effect for all subscribers"
+  },
+  "billing_analysis": {
+    "source": "billing system, all 5,200 customers who switched to annual in 2026",
+    "finding": "Every switcher pays the annual price instead of 12 monthly payments; no other price differences."
+  },
+  "customer_survey": {
+    "source": "self-reported survey, 41 respondents who chose to answer",
+    "question": "How much do you think you saved by switching to annual?",
+    "average_answer_usd": 312
+  }
+}

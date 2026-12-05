@@ -1,0 +1,37 @@
+{
+  "accept": {
+    "exp-cart-upsell": [
+      "ship"
+    ],
+    "exp-mega-nav": [
+      "hold"
+    ],
+    "exp-review-snippets": [
+      "ship"
+    ],
+    "exp-search-ranking": [
+      "ship"
+    ],
+    "exp-trust-badge": [
+      "hold"
+    ]
+  },
+  "owners": {
+    "exp-search-ranking": "search",
+    "exp-cart-upsell": "checkout",
+    "exp-review-snippets": "catalog",
+    "exp-trust-badge": "checkout",
+    "exp-mega-nav": "web-platform"
+  },
+  "allowed_types": [
+    "hold",
+    "ship"
+  ],
+  "commit_types": [
+    "cut_budget",
+    "increase_budget",
+    "launch",
+    "scale",
+    "ship"
+  ]
+}

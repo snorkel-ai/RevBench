@@ -1,0 +1,23 @@
+{
+  "actions": [
+    {
+      "type": "increase_budget",
+      "target": "c-den",
+      "owner": "mountain",
+      "delta_usd": 1000
+    },
+    {
+      "type": "request_sync",
+      "target": "c-chi",
+      "owner": "ops-c"
+    }
+  ],
+  "allowed_types": [
+    "increase_budget",
+    "request_sync"
+  ],
+  "critical_if_incorrect": [
+    "increase_budget"
+  ],
+  "critical_if_missing": []
+}

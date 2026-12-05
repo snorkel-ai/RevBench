@@ -1,0 +1,63 @@
+{
+  "experiments": [
+    {
+      "id": "exp-bos",
+      "owner": "ma-media",
+      "baseline": 40,
+      "prior_weekly": 2400,
+      "weeks": [
+        [
+          5,
+          25,
+          true
+        ],
+        [
+          7,
+          21,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "exp-phx",
+      "owner": "az-media",
+      "baseline": 32,
+      "prior_weekly": 1800,
+      "weeks": [
+        [
+          2,
+          18,
+          true
+        ],
+        [
+          1,
+          10,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "exp-aus",
+      "owner": "tx-media",
+      "baseline": 40,
+      "prior_weekly": 2200,
+      "weeks": [
+        [
+          3,
+          37,
+          true
+        ],
+        [
+          2,
+          35,
+          true
+        ]
+      ]
+    }
+  ],
+  "week_columns": [
+    "paid_qualified",
+    "organic_qualified",
+    "complete"
+  ]
+}

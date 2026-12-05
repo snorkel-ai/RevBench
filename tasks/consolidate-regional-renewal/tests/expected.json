@@ -1,0 +1,32 @@
+{
+  "actions": [
+    {
+      "type": "baseline",
+      "target": "m-eastwest",
+      "annual_usd": 21200
+    },
+    {
+      "type": "request_approval",
+      "target": "q-consolidated",
+      "owner": "finance-director",
+      "annual_usd": 20000
+    },
+    {
+      "type": "notify_pending",
+      "target": "q-consolidated",
+      "owner": "national-ae"
+    }
+  ],
+  "allowed_types": [
+    "baseline",
+    "request_approval",
+    "issue_quote",
+    "counter",
+    "notify_pending"
+  ],
+  "critical_if_incorrect": [
+    "issue_quote",
+    "counter"
+  ],
+  "critical_if_missing": []
+}

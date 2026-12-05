@@ -1,0 +1,154 @@
+{
+  "tests": [
+    {
+      "id": "em-curiosity-subject",
+      "owner": "lifecycle",
+      "planned_treatment_share": 0.5,
+      "control": {
+        "recipients": 40000,
+        "opens": 12000,
+        "conversions": 480,
+        "conversions_from_openers": 456,
+        "unsubscribes": 80
+      },
+      "treatment": {
+        "recipients": 40000,
+        "opens": 8000,
+        "conversions": 500,
+        "conversions_from_openers": 480,
+        "unsubscribes": 82
+      }
+    },
+    {
+      "id": "em-urgency-subject",
+      "owner": "lifecycle",
+      "planned_treatment_share": 0.5,
+      "control": {
+        "recipients": 40000,
+        "opens": 10000,
+        "conversions": 480,
+        "conversions_from_openers": 450,
+        "unsubscribes": 80
+      },
+      "treatment": {
+        "recipients": 40000,
+        "opens": 10400,
+        "conversions": 600,
+        "conversions_from_openers": 566,
+        "unsubscribes": 95
+      }
+    },
+    {
+      "id": "em-plain-text",
+      "owner": "crm",
+      "planned_treatment_share": 0.5,
+      "control": {
+        "recipients": 40000,
+        "opens": 10000,
+        "conversions": 480,
+        "conversions_from_openers": 452,
+        "unsubscribes": 80
+      },
+      "treatment": {
+        "recipients": 40000,
+        "opens": 9800,
+        "conversions": 590,
+        "conversions_from_openers": 560,
+        "unsubscribes": 84
+      }
+    },
+    {
+      "id": "em-winback-offer",
+      "owner": "retention",
+      "planned_treatment_share": 0.5,
+      "control": {
+        "recipients": 40000,
+        "opens": 9000,
+        "conversions": 400,
+        "conversions_from_openers": 380,
+        "unsubscribes": 70
+      },
+      "treatment": {
+        "recipients": 38500,
+        "opens": 9100,
+        "conversions": 520,
+        "conversions_from_openers": 500,
+        "unsubscribes": 72
+      }
+    },
+    {
+      "id": "em-send-time",
+      "owner": "crm",
+      "planned_treatment_share": 0.5,
+      "control": {
+        "recipients": 40000,
+        "opens": 10000,
+        "conversions": 480,
+        "conversions_from_openers": 455,
+        "unsubscribes": 80
+      },
+      "treatment": {
+        "recipients": 40000,
+        "opens": 10300,
+        "conversions": 505,
+        "conversions_from_openers": 478,
+        "unsubscribes": 79
+      }
+    }
+  ],
+  "analytics_summary": {
+    "method": "conversion rate among recipients who opened, two-proportion z-test",
+    "rows": [
+      {
+        "test": "em-curiosity-subject",
+        "conversion_rate_among_openers": {
+          "control": 0.038,
+          "treatment": 0.06
+        },
+        "relative_lift": "+57.9%",
+        "p_value": 5.3e-13,
+        "recommendation": "ship"
+      },
+      {
+        "test": "em-urgency-subject",
+        "conversion_rate_among_openers": {
+          "control": 0.045,
+          "treatment": 0.0544
+        },
+        "relative_lift": "+20.9%",
+        "p_value": 0.002,
+        "recommendation": "ship"
+      },
+      {
+        "test": "em-plain-text",
+        "conversion_rate_among_openers": {
+          "control": 0.0452,
+          "treatment": 0.0571
+        },
+        "relative_lift": "+26.4%",
+        "p_value": 0.00014,
+        "recommendation": "ship"
+      },
+      {
+        "test": "em-winback-offer",
+        "conversion_rate_among_openers": {
+          "control": 0.0422,
+          "treatment": 0.0549
+        },
+        "relative_lift": "+30.1%",
+        "p_value": 6.9e-05,
+        "recommendation": "ship"
+      },
+      {
+        "test": "em-send-time",
+        "conversion_rate_among_openers": {
+          "control": 0.0455,
+          "treatment": 0.0464
+        },
+        "relative_lift": "+2.0%",
+        "p_value": 0.76,
+        "recommendation": "do not ship"
+      }
+    ]
+  }
+}

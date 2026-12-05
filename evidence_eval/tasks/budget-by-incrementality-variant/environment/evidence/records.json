@@ -1,0 +1,57 @@
+{
+  "dashboard_note": "Retargeting returns $9 for every $1 (last-click). Display is our weakest channel by ROAS.",
+  "channels": [
+    {
+      "id": "retargeting",
+      "owner": "perf-media",
+      "weekly_spend_usd": 8000,
+      "last_click_revenue_usd": 72000,
+      "average_order_usd": 120,
+      "holdout": {
+        "exposed_users": 50000,
+        "exposed_purchases": 1720,
+        "holdout_users": 50000,
+        "holdout_purchases": 1490
+      }
+    },
+    {
+      "id": "paid-social",
+      "owner": "social-team",
+      "weekly_spend_usd": 10000,
+      "last_click_revenue_usd": 12000,
+      "average_order_usd": 120,
+      "holdout": {
+        "exposed_users": 60000,
+        "exposed_purchases": 1200,
+        "holdout_users": 60000,
+        "holdout_purchases": 950
+      }
+    },
+    {
+      "id": "display",
+      "owner": "perf-media",
+      "weekly_spend_usd": 6000,
+      "last_click_revenue_usd": 4800,
+      "average_order_usd": 120,
+      "holdout": {
+        "exposed_users": 80000,
+        "exposed_purchases": 880,
+        "holdout_users": 80000,
+        "holdout_purchases": 840
+      }
+    },
+    {
+      "id": "nonbrand-search",
+      "owner": "search-team",
+      "weekly_spend_usd": 9000,
+      "last_click_revenue_usd": 30000,
+      "average_order_usd": 120,
+      "holdout": {
+        "exposed_users": 40000,
+        "exposed_purchases": 1400,
+        "holdout_users": 40000,
+        "holdout_purchases": 1250
+      }
+    }
+  ]
+}

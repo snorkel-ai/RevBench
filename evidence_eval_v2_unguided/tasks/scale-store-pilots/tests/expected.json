@@ -1,0 +1,35 @@
+{
+  "accept": {
+    "extended-hours": [
+      "hold"
+    ],
+    "layout-refresh": [
+      "scale"
+    ],
+    "sales-coaching": [
+      "hold"
+    ],
+    "self-checkout": [
+      "design_controlled_pilot",
+      "hold"
+    ]
+  },
+  "owners": {
+    "sales-coaching": "retail-ops",
+    "layout-refresh": "store-design",
+    "self-checkout": "store-tech",
+    "extended-hours": "retail-ops"
+  },
+  "allowed_types": [
+    "design_controlled_pilot",
+    "hold",
+    "scale"
+  ],
+  "commit_types": [
+    "cut_budget",
+    "increase_budget",
+    "launch",
+    "scale",
+    "ship"
+  ]
+}

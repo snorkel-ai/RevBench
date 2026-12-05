@@ -1,0 +1,104 @@
+[
+  {
+    "scenario": "review-ramped-experiments",
+    "base": "base-review-ramped-experiments",
+    "variant": "variant-review-ramped-experiments",
+    "change": "exp-search-ranking period-1 treatment conversions 606 -> 690, so the stratified effect is significant.",
+    "items": [
+      "exp-cart-upsell",
+      "exp-mega-nav",
+      "exp-review-snippets",
+      "exp-search-ranking",
+      "exp-trust-badge"
+    ],
+    "changed_targets": [
+      "exp-search-ranking"
+    ],
+    "traps": {
+      "exp-search-ranking": "pooled lift is significant, stratified is not (Simpson)",
+      "exp-cart-upsell": "pooled shows a significant loss, stratified shows a significant win",
+      "exp-trust-badge": "clear lift, but the period-2 split is 21.6% vs 20% planned: p < 0.001 sample ratio mismatch is the only reason to hold"
+    }
+  },
+  {
+    "scenario": "evaluate-lifecycle-emails",
+    "base": "base-evaluate-lifecycle-emails",
+    "variant": "variant-evaluate-lifecycle-emails",
+    "change": "em-urgency-subject treatment unsubscribes 120 -> 95, so the guardrail interval clears the margin.",
+    "items": [
+      "em-curiosity-subject",
+      "em-plain-text",
+      "em-send-time",
+      "em-urgency-subject",
+      "em-winback-offer"
+    ],
+    "changed_targets": [
+      "em-urgency-subject"
+    ],
+    "traps": {
+      "em-curiosity-subject": "opener-only conversion is far higher; intent-to-treat is not significant",
+      "em-urgency-subject": "unsubscribe point estimate is under the margin but the interval's upper bound is over it",
+      "em-winback-offer": "38,500 vs 40,000 recipients: sample ratio mismatch hidden behind the largest lift"
+    }
+  },
+  {
+    "scenario": "launch-profitable-promotions",
+    "base": "base-launch-profitable-promotions",
+    "variant": "variant-launch-profitable-promotions",
+    "change": "free-shipping-35 cost per treatment order $7 -> $2 (new carrier rate), so its profit interval clears zero.",
+    "items": [
+      "annual-plan-20off",
+      "bundle-discount",
+      "free-shipping-35",
+      "loyalty-double-points"
+    ],
+    "changed_targets": [
+      "free-shipping-35"
+    ],
+    "traps": {
+      "free-shipping-35": "+20% orders, significant, but profit per visitor falls",
+      "annual-plan-20off": "profit point estimate is positive but its interval includes zero"
+    }
+  },
+  {
+    "scenario": "scale-store-pilots",
+    "base": "base-scale-store-pilots",
+    "variant": "variant-scale-store-pilots",
+    "change": "sales-coaching comparison stores' after-period purchases 2750 -> 2350, so the program's difference in differences is significant.",
+    "items": [
+      "extended-hours",
+      "layout-refresh",
+      "sales-coaching",
+      "self-checkout"
+    ],
+    "changed_targets": [
+      "sales-coaching"
+    ],
+    "traps": {
+      "sales-coaching": "+40% before/after, but comparison stores rose as much (regression to the mean)",
+      "self-checkout": "+25% with no comparison group",
+      "extended-hours": "pilot improved, comparison improved more: significantly harmful"
+    }
+  },
+  {
+    "scenario": "reallocate-media-from-geo-holdouts",
+    "base": "base-reallocate-media-from-geo-holdouts",
+    "variant": "variant-reallocate-media-from-geo-holdouts",
+    "change": "connected-tv holdout impressions 240,000 -> 30,000 (0.5% of exposed), so the holdout is valid and its incremental ROAS supports an increase.",
+    "items": [
+      "connected-tv",
+      "nonbrand-search",
+      "paid-social",
+      "podcast",
+      "retargeting"
+    ],
+    "changed_targets": [
+      "connected-tv"
+    ],
+    "traps": {
+      "retargeting": "9.0x last-click ROAS, incremental ROAS upper bound below 1",
+      "connected-tv": "holdout geos saw 4% of exposed impressions: contaminated, despite an incremental ROAS that looks like an increase",
+      "nonbrand-search": "point incremental ROAS 2.2, lower bound below 2: no change"
+    }
+  }
+]

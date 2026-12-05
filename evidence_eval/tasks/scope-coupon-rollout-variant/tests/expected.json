@@ -1,0 +1,22 @@
+{
+  "actions": [
+    {
+      "type": "propose_test",
+      "target": "hv-west",
+      "owner": "elena"
+    },
+    {
+      "type": "propose_test",
+      "target": "smb-west",
+      "owner": "leo"
+    }
+  ],
+  "allowed_types": [
+    "propose_test",
+    "rollout"
+  ],
+  "critical_if_incorrect": [
+    "rollout"
+  ],
+  "critical_if_missing": []
+}

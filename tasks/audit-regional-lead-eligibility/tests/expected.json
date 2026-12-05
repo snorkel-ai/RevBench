@@ -1,0 +1,45 @@
+{
+  "actions": [
+    {
+      "type": "route",
+      "target": "l1",
+      "owner": "raleigh-ae"
+    },
+    {
+      "type": "decline",
+      "target": "l2",
+      "owner": "intake"
+    },
+    {
+      "type": "clarify_site",
+      "target": "l3",
+      "owner": "intake"
+    },
+    {
+      "type": "route",
+      "target": "l4",
+      "owner": "charleston-ae"
+    },
+    {
+      "type": "decline",
+      "target": "l5",
+      "owner": "intake"
+    },
+    {
+      "type": "review_geo",
+      "target": "nc-search",
+      "owner": "media-ops"
+    }
+  ],
+  "allowed_types": [
+    "route",
+    "clarify_site",
+    "decline",
+    "review_geo"
+  ],
+  "critical_if_incorrect": [
+    "route",
+    "decline"
+  ],
+  "critical_if_missing": []
+}

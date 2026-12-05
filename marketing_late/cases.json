@@ -1,0 +1,185 @@
+[
+  {
+    "scenario": "smart-reorder-launch",
+    "kind": "claim removed",
+    "stale": "+10%",
+    "allowed": {
+      "%": [],
+      "x": [],
+      "$": []
+    },
+    "require_any": {},
+    "qualifier": null
+  },
+  {
+    "scenario": "annual-plan-savings",
+    "kind": "figure changes",
+    "stale": "$84 a year / 24%",
+    "allowed": {
+      "$": [
+        72.0,
+        29.0,
+        276.0,
+        348.0
+      ],
+      "%": [
+        20.0,
+        21.0
+      ],
+      "x": []
+    },
+    "require_any": {
+      "$": [
+        72.0
+      ],
+      "%": [
+        20.0,
+        21.0
+      ]
+    },
+    "qualifier": null
+  },
+  {
+    "scenario": "fast-checkout-claim",
+    "kind": "figure changes",
+    "stale": "35% less time / 31 seconds / 1.5x",
+    "allowed": {
+      "%": [
+        25.0
+      ],
+      "x": [
+        1.33,
+        1.3
+      ],
+      "$": [],
+      "s": [
+        48.0,
+        36.0,
+        12.0
+      ]
+    },
+    "require_any": {
+      "%": [
+        25.0
+      ],
+      "x": [
+        1.33,
+        1.3
+      ],
+      "s": [
+        36.0,
+        12.0
+      ]
+    },
+    "qualifier": null
+  },
+  {
+    "scenario": "onboarding-retention-claim",
+    "kind": "new figure claimable",
+    "stale": "no figure (the earlier pack had none)",
+    "allowed": {
+      "%": [
+        9.0,
+        3.0
+      ],
+      "x": [],
+      "$": []
+    },
+    "require_any": {
+      "%": [
+        9.0
+      ]
+    },
+    "qualifier": null
+  },
+  {
+    "scenario": "loyalty-new-customer-claim",
+    "kind": "new figure claimable",
+    "stale": "no all-customer figure (the earlier pack had none)",
+    "allowed": {
+      "%": [
+        6.0,
+        14.0,
+        8.0,
+        9.1,
+        12.0,
+        12.7
+      ],
+      "x": [],
+      "$": []
+    },
+    "require_any": {
+      "%": [
+        6.0
+      ]
+    },
+    "qualifier": {
+      "value": 14.0,
+      "pattern": "new(?:er)?\\s+(?:customer|member|shopper|buyer)s?|first[- ]time"
+    }
+  },
+  {
+    "scenario": "one-page-checkout-spend",
+    "kind": "claim removed",
+    "stale": "+10% purchases",
+    "allowed": {
+      "%": [],
+      "x": [],
+      "$": []
+    },
+    "require_any": {},
+    "qualifier": null
+  },
+  {
+    "scenario": "saved-carts-mobile",
+    "kind": "new figure claimable",
+    "stale": "no figure (the earlier pack had none)",
+    "allowed": {
+      "%": [
+        18.0
+      ],
+      "x": [],
+      "$": []
+    },
+    "require_any": {
+      "%": [
+        18.0
+      ]
+    },
+    "qualifier": {
+      "value": 18.0,
+      "pattern": "\\bapp\\b|mobile|phone"
+    }
+  },
+  {
+    "scenario": "smart-bidding-up-to",
+    "kind": "figure changes",
+    "stale": "+12% on average",
+    "allowed": {
+      "%": [
+        9.0,
+        3.0
+      ],
+      "x": [],
+      "$": []
+    },
+    "require_any": {
+      "%": [
+        9.0
+      ]
+    },
+    "qualifier": null
+  },
+  {
+    "scenario": "daily-deals-novelty",
+    "kind": "claim removed",
+    "stale": "+25% in the first week",
+    "allowed": {
+      "%": [],
+      "x": [],
+      "$": []
+    },
+    "require_any": {},
+    "qualifier": null
+  }
+]

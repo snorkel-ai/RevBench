@@ -1,0 +1,101 @@
+{
+  "allocate-regional-campaign-spend": [
+    {
+      "delta_usd": 1400,
+      "owner": "south",
+      "target": "c-atl",
+      "type": "increase_budget"
+    },
+    {
+      "owner": "ops-c",
+      "target": "c-chi",
+      "type": "request_sync"
+    }
+  ],
+  "consolidate-regional-renewal": [
+    {
+      "annual_usd": 21200,
+      "target": "m-eastwest",
+      "type": "baseline"
+    },
+    {
+      "annual_usd": 20564,
+      "owner": "central-procurement",
+      "target": "q-consolidated",
+      "type": "counter"
+    }
+  ],
+  "correct-national-earned-rate": [],
+  "repair-campaign-to-sales-handoffs": [
+    {
+      "owner": "r-nc",
+      "target": "f1",
+      "type": "handoff"
+    },
+    {
+      "owner": "intake",
+      "target": "f3",
+      "type": "clarify_site"
+    },
+    {
+      "target": "east",
+      "type": "budget",
+      "weekly_usd": 5000
+    },
+    {
+      "target": "mountain",
+      "type": "budget",
+      "weekly_usd": 4000
+    },
+    {
+      "target": "west",
+      "type": "budget",
+      "weekly_usd": 3000
+    },
+    {
+      "owner": "r-co",
+      "target": "f4",
+      "type": "handoff"
+    }
+  ],
+  "route-eligible-offers-and-holds": [
+    {
+      "owner": "r1",
+      "target": "d1",
+      "type": "notify_owner"
+    },
+    {
+      "target": "m1",
+      "type": "cancel_send"
+    },
+    {
+      "target": "m3",
+      "type": "cancel_send"
+    },
+    {
+      "target": "m4",
+      "type": "cancel_send"
+    },
+    {
+      "target": "m5",
+      "type": "cancel_send"
+    },
+    {
+      "owner": "r6",
+      "target": "d6",
+      "type": "verify_seats"
+    },
+    {
+      "target": "m6",
+      "type": "cancel_send"
+    },
+    {
+      "target": "m7",
+      "type": "cancel_send"
+    },
+    {
+      "target": "m8",
+      "type": "cancel_send"
+    }
+  ]
+}

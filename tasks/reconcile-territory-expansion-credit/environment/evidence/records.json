@@ -1,0 +1,73 @@
+{
+  "quarter": "2026-Q4",
+  "national_rep": "chi",
+  "orders": [
+    [
+      "ord-d",
+      "central",
+      "den",
+      80000,
+      6000,
+      "signed"
+    ],
+    [
+      "ord-p",
+      "local",
+      "phx",
+      50000,
+      4000,
+      "signed"
+    ],
+    [
+      "ord-c",
+      "central",
+      "chi",
+      30000,
+      2000,
+      "signed"
+    ],
+    [
+      "ord-x",
+      "central",
+      "den",
+      90000,
+      8000,
+      "draft"
+    ]
+  ],
+  "columns": [
+    "order",
+    "signing_authority",
+    "install_rep",
+    "amount",
+    "commission_pool",
+    "status"
+  ],
+  "crm_submissions": [
+    [
+      "opp11",
+      "ord-d"
+    ],
+    [
+      "opp12",
+      "ord-p"
+    ],
+    [
+      "opp13",
+      "ord-d"
+    ],
+    [
+      "opp14",
+      "ord-c"
+    ],
+    [
+      "opp15",
+      "ord-x"
+    ]
+  ],
+  "memo": "Acquisition announced. Change of purchasing authority starts next quarter.",
+  "submission_columns": [
+    "opportunity",
+    "signed_or_draft_order_id"
+  ]
+}

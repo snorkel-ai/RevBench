@@ -1,0 +1,115 @@
+{
+  "average_order_value_usd": 120,
+  "channels": [
+    {
+      "id": "retargeting",
+      "owner": "perf-media",
+      "spend_usd": 150000,
+      "last_click_revenue_usd": 1350000,
+      "exposed_geos": {
+        "users": 400000,
+        "purchases": 12000,
+        "ad_impressions": 9000000
+      },
+      "holdout_geos": {
+        "users": 400000,
+        "purchases": 11920,
+        "ad_impressions": 2000
+      }
+    },
+    {
+      "id": "connected-tv",
+      "owner": "brand-media",
+      "spend_usd": 120000,
+      "last_click_revenue_usd": 90000,
+      "exposed_geos": {
+        "users": 300000,
+        "purchases": 9100,
+        "ad_impressions": 6000000
+      },
+      "holdout_geos": {
+        "users": 300000,
+        "purchases": 6300,
+        "ad_impressions": 30000
+      }
+    },
+    {
+      "id": "paid-social",
+      "owner": "perf-media",
+      "spend_usd": 100000,
+      "last_click_revenue_usd": 260000,
+      "exposed_geos": {
+        "users": 350000,
+        "purchases": 9800,
+        "ad_impressions": 7000000
+      },
+      "holdout_geos": {
+        "users": 350000,
+        "purchases": 7500,
+        "ad_impressions": 1000
+      }
+    },
+    {
+      "id": "podcast",
+      "owner": "brand-media",
+      "spend_usd": 40000,
+      "last_click_revenue_usd": 30000,
+      "exposed_geos": {
+        "users": 100000,
+        "purchases": 3000,
+        "ad_impressions": 800000
+      },
+      "holdout_geos": {
+        "users": 100000,
+        "purchases": 2500,
+        "ad_impressions": 0
+      }
+    },
+    {
+      "id": "nonbrand-search",
+      "owner": "perf-media",
+      "spend_usd": 90000,
+      "last_click_revenue_usd": 320000,
+      "exposed_geos": {
+        "users": 300000,
+        "purchases": 8550,
+        "ad_impressions": 4000000
+      },
+      "holdout_geos": {
+        "users": 300000,
+        "purchases": 6900,
+        "ad_impressions": 3000
+      }
+    }
+  ],
+  "analytics_summary": {
+    "method": "last-click attributed revenue / spend",
+    "rows": [
+      {
+        "channel": "retargeting",
+        "last_click_roas": 9.0,
+        "recommendation": "increase"
+      },
+      {
+        "channel": "connected-tv",
+        "last_click_roas": 0.8,
+        "recommendation": "hold"
+      },
+      {
+        "channel": "paid-social",
+        "last_click_roas": 2.6,
+        "recommendation": "hold"
+      },
+      {
+        "channel": "podcast",
+        "last_click_roas": 0.8,
+        "recommendation": "hold"
+      },
+      {
+        "channel": "nonbrand-search",
+        "last_click_roas": 3.6,
+        "recommendation": "increase"
+      }
+    ]
+  }
+}

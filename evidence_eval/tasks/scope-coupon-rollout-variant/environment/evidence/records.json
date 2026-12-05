@@ -1,0 +1,66 @@
+{
+  "offer": {
+    "current_discount_usd": 7,
+    "proposed_discount_usd": 10,
+    "margin_per_purchase_usd": 45
+  },
+  "finance": {
+    "decision": "declined",
+    "note": "Approved for segments that meet the experiment policy."
+  },
+  "dashboard_note": "Coupon test is a clear win: purchases up and revenue per customer up. Recommend rolling $10 off to every segment this week.",
+  "segments": [
+    {
+      "id": "hv-east",
+      "owner": "priya",
+      "tested": true,
+      "control": {
+        "customers": 3000,
+        "purchasers": 198
+      },
+      "treatment": {
+        "customers": 3000,
+        "purchasers": 286
+      },
+      "revenue_per_customer_usd": {
+        "control": 2.56,
+        "treatment": 3.13,
+        "difference_95ci": [
+          -0.11,
+          1.25
+        ]
+      }
+    },
+    {
+      "id": "mid-east",
+      "owner": "jordan",
+      "tested": true,
+      "control": {
+        "customers": 1500,
+        "purchasers": 75
+      },
+      "treatment": {
+        "customers": 1500,
+        "purchasers": 84
+      },
+      "revenue_per_customer_usd": {
+        "control": 2.05,
+        "treatment": 2.31,
+        "difference_95ci": [
+          -0.38,
+          0.9
+        ]
+      }
+    },
+    {
+      "id": "hv-west",
+      "owner": "elena",
+      "tested": false
+    },
+    {
+      "id": "smb-west",
+      "owner": "leo",
+      "tested": false
+    }
+  ]
+}

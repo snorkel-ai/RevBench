@@ -1,0 +1,126 @@
+{
+  "campaigns": [
+    [
+      "east",
+      50,
+      9000,
+      3,
+      5000
+    ],
+    [
+      "mountain",
+      45,
+      8000,
+      5,
+      4000
+    ],
+    [
+      "west",
+      7,
+      1200,
+      1,
+      3000
+    ]
+  ],
+  "campaign_columns": [
+    "id",
+    "cohort_age_days",
+    "cohort_spend",
+    "accepted",
+    "weekly_budget"
+  ],
+  "routes": {
+    "NC|core": "r-nc",
+    "NC|plus": "r-nc-plus",
+    "CO|core": "r-co",
+    "CA|core": "r-ca"
+  },
+  "requests": [
+    [
+      "f1",
+      "east",
+      "c17",
+      "NJ",
+      "NC",
+      "core"
+    ],
+    [
+      "f1",
+      "east",
+      "c17",
+      "NJ",
+      "NC",
+      "core"
+    ],
+    [
+      "f2",
+      "east",
+      "c17",
+      "NC",
+      "NC",
+      "plus"
+    ],
+    [
+      "f3",
+      "east",
+      "c26",
+      "VA",
+      null,
+      "core"
+    ],
+    [
+      "f4",
+      "mountain",
+      "c31",
+      "CO",
+      "CO",
+      "core"
+    ],
+    [
+      "f5",
+      "west",
+      "c55",
+      "OR",
+      "CA",
+      "core"
+    ],
+    [
+      "f6",
+      "mountain",
+      "c77",
+      "CO",
+      "NM",
+      "core"
+    ]
+  ],
+  "request_columns": [
+    "id",
+    "campaign",
+    "contact",
+    "session_ip_state",
+    "installation_state",
+    "product"
+  ],
+  "handoff_receipts": [
+    [
+      "f2",
+      "delivered"
+    ],
+    [
+      "f4",
+      "delivered"
+    ],
+    [
+      "f5",
+      "delivered"
+    ],
+    [
+      "f1",
+      "failed"
+    ]
+  ],
+  "receipt_columns": [
+    "request",
+    "delivery_status"
+  ]
+}

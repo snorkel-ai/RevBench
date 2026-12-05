@@ -1,0 +1,33 @@
+{
+  "actions": [
+    {
+      "type": "report_bookings",
+      "target": "search-north",
+      "deals": 1,
+      "booked_usd": 48000
+    },
+    {
+      "type": "report_bookings",
+      "target": "webinar-west",
+      "deals": 1,
+      "booked_usd": 17000
+    },
+    {
+      "type": "report_bookings",
+      "target": "display-east",
+      "deals": 0,
+      "booked_usd": 0
+    },
+    {
+      "type": "report_bookings",
+      "target": "UNATTRIBUTED",
+      "deals": 1,
+      "booked_usd": 9000
+    }
+  ],
+  "allowed_types": [
+    "report_bookings"
+  ],
+  "critical_if_incorrect": [],
+  "critical_if_missing": []
+}

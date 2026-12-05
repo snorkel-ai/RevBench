@@ -1,0 +1,6 @@
+{
+  "reward": {
+    "unit": "fraction",
+    "description": "Action-set F1 between proposed and expected operations (2M/(P+E)); 0 for malformed output, unknown operation types, or task-specific critical errors."
+  }
+}

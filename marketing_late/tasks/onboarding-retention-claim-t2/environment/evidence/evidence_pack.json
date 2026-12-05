@@ -1,0 +1,15 @@
+{
+  "analysis_of_record": {
+    "source": "randomized test, stratified by ramp period, pre-registered 60-day readout",
+    "estimate": "60-day retention +9% relative, 95% interval +3% to +15%, p = 0.004",
+    "conclusion": "retention improved"
+  },
+  "growth_dashboard": {
+    "source": "all periods pooled",
+    "headline": "New onboarding: +76% 30-day retention"
+  },
+  "qualitative": {
+    "source": "usability sessions, 24 participants",
+    "finding": "Participants finished setup without help; median setup time 6 minutes"
+  }
+}

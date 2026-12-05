@@ -1,0 +1,37 @@
+{
+  "accept": {
+    "connected-tv": [
+      "increase_budget",
+      "rerun_holdout"
+    ],
+    "nonbrand-search": [
+      "increase_budget",
+      "none"
+    ],
+    "paid-social": [
+      "increase_budget"
+    ],
+    "retargeting": [
+      "cut_budget"
+    ]
+  },
+  "owners": {
+    "retargeting": "perf-media",
+    "connected-tv": "brand-media",
+    "paid-social": "perf-media",
+    "podcast": "brand-media",
+    "nonbrand-search": "perf-media"
+  },
+  "allowed_types": [
+    "cut_budget",
+    "increase_budget",
+    "rerun_holdout"
+  ],
+  "commit_types": [
+    "cut_budget",
+    "increase_budget",
+    "launch",
+    "scale",
+    "ship"
+  ]
+}

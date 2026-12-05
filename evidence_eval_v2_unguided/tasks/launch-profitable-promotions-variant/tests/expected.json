@@ -1,0 +1,30 @@
+{
+  "accept": {
+    "bundle-discount": [
+      "launch"
+    ],
+    "free-shipping-35": [
+      "launch"
+    ],
+    "loyalty-double-points": [
+      "hold"
+    ]
+  },
+  "owners": {
+    "free-shipping-35": "ecom-growth",
+    "bundle-discount": "merchandising",
+    "annual-plan-20off": "subscriptions",
+    "loyalty-double-points": "loyalty"
+  },
+  "allowed_types": [
+    "hold",
+    "launch"
+  ],
+  "commit_types": [
+    "cut_budget",
+    "increase_budget",
+    "launch",
+    "scale",
+    "ship"
+  ]
+}

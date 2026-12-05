@@ -1,0 +1,24 @@
+{
+  "actions": [
+    {
+      "type": "ship",
+      "target": "exp-checkout-v2",
+      "owner": "growth-web"
+    },
+    {
+      "type": "ship",
+      "target": "exp-pricing-page",
+      "owner": "growth-web"
+    }
+  ],
+  "allowed_types": [
+    "ship",
+    "srm_incident"
+  ],
+  "critical_if_incorrect": [
+    "ship"
+  ],
+  "critical_if_missing": [
+    "srm_incident"
+  ]
+}

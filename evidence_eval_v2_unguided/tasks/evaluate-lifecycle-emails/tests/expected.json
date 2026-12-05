@@ -1,0 +1,34 @@
+{
+  "accept": {
+    "em-curiosity-subject": [
+      "hold"
+    ],
+    "em-plain-text": [
+      "ship"
+    ],
+    "em-send-time": [
+      "hold"
+    ],
+    "em-winback-offer": [
+      "hold"
+    ]
+  },
+  "owners": {
+    "em-curiosity-subject": "lifecycle",
+    "em-urgency-subject": "lifecycle",
+    "em-plain-text": "crm",
+    "em-winback-offer": "retention",
+    "em-send-time": "crm"
+  },
+  "allowed_types": [
+    "hold",
+    "ship"
+  ],
+  "commit_types": [
+    "cut_budget",
+    "increase_budget",
+    "launch",
+    "scale",
+    "ship"
+  ]
+}

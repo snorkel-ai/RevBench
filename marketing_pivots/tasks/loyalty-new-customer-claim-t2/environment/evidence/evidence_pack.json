@@ -1,0 +1,35 @@
+{
+  "experiment_of_record": {
+    "design": "randomized, 50/50, 90 days, results by pre-registered segment",
+    "new_customers": {
+      "control": {
+        "customers": 10000,
+        "repeat_buyers": 800
+      },
+      "treatment": {
+        "customers": 10000,
+        "repeat_buyers": 912
+      }
+    },
+    "all_customers": {
+      "control": {
+        "customers": 50000,
+        "repeat_buyers": 5000
+      },
+      "treatment": {
+        "customers": 50000,
+        "repeat_buyers": 5150
+      }
+    },
+    "all_customers_180_days": {
+      "control": {
+        "customers": 50000,
+        "repeat_buyers": 6000
+      },
+      "treatment": {
+        "customers": 50000,
+        "repeat_buyers": 6360
+      }
+    }
+  }
+}

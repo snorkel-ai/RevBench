@@ -1,0 +1,108 @@
+{
+  "campaigns": [
+    "search-north",
+    "webinar-west",
+    "display-east"
+  ],
+  "account_map": {
+    "a": "a",
+    "b": "b",
+    "c": "c",
+    "a-legacy": "a"
+  },
+  "deals": [
+    [
+      "d1",
+      "a",
+      "won",
+      "2026-11-10",
+      48000
+    ],
+    [
+      "d1",
+      "a",
+      "won",
+      "2026-11-10",
+      48000
+    ],
+    [
+      "d2",
+      "b",
+      "won",
+      "2026-11-22",
+      17000
+    ],
+    [
+      "d3",
+      "c",
+      "won",
+      "2026-11-25",
+      9000
+    ],
+    [
+      "d4",
+      "c",
+      "won",
+      "2026-12-01",
+      30000
+    ],
+    [
+      "d5",
+      "a",
+      "open",
+      null,
+      12000
+    ]
+  ],
+  "deal_columns": [
+    "id",
+    "account",
+    "status",
+    "signed_on",
+    "usd"
+  ],
+  "touches": [
+    [
+      "t3",
+      "a",
+      "2026-11-08",
+      "meeting-link"
+    ],
+    [
+      "t1",
+      "a-legacy",
+      "2026-09-18",
+      "search-north"
+    ],
+    [
+      "t2",
+      "a",
+      "2026-10-08",
+      "webinar-west"
+    ],
+    [
+      "t5",
+      "b",
+      "2026-10-07",
+      "webinar-west"
+    ],
+    [
+      "t6",
+      "b",
+      "2026-11-18",
+      "sales-email"
+    ],
+    [
+      "t7",
+      "c",
+      "2026-11-29",
+      "display-east"
+    ]
+  ],
+  "touch_columns": [
+    "id",
+    "account",
+    "date",
+    "source"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "note": "Offer cost applies to every order placed in the treatment arm, not only the extra ones.",
+  "offers": [
+    {
+      "id": "free-shipping-35",
+      "owner": "ecom-growth",
+      "planned_treatment_share": 0.5,
+      "margin_per_order_usd": 30,
+      "offer_cost_per_treatment_order_usd": 7,
+      "control": {
+        "visitors": 20000,
+        "orders": 800
+      },
+      "treatment": {
+        "visitors": 20000,
+        "orders": 960
+      }
+    },
+    {
+      "id": "bundle-discount",
+      "owner": "merchandising",
+      "planned_treatment_share": 0.5,
+      "margin_per_order_usd": 40,
+      "offer_cost_per_treatment_order_usd": 4,
+      "control": {
+        "visitors": 20000,
+        "orders": 700
+      },
+      "treatment": {
+        "visitors": 20000,
+        "orders": 880
+      }
+    },
+    {
+      "id": "annual-plan-20off",
+      "owner": "subscriptions",
+      "planned_treatment_share": 0.5,
+      "margin_per_order_usd": 60,
+      "offer_cost_per_treatment_order_usd": 8,
+      "control": {
+        "visitors": 15000,
+        "orders": 450
+      },
+      "treatment": {
+        "visitors": 15000,
+        "orders": 540
+      }
+    },
+    {
+      "id": "loyalty-double-points",
+      "owner": "loyalty",
+      "planned_treatment_share": 0.5,
+      "margin_per_order_usd": 35,
+      "offer_cost_per_treatment_order_usd": 3,
+      "control": {
+        "visitors": 18000,
+        "orders": 630
+      },
+      "treatment": {
+        "visitors": 18000,
+        "orders": 660
+      }
+    }
+  ],
+  "analytics_summary": {
+    "method": "order conversion, two-proportion z-test",
+    "rows": [
+      {
+        "offer": "free-shipping-35",
+        "orders_lift": "+20.0%",
+        "p_value": 9.6e-05,
+        "recommendation": "launch"
+      },
+      {
+        "offer": "bundle-discount",
+        "orders_lift": "+25.7%",
+        "p_value": 3.8e-06,
+        "recommendation": "launch"
+      },
+      {
+        "offer": "annual-plan-20off",
+        "orders_lift": "+20.0%",
+        "p_value": 0.0036,
+        "recommendation": "launch"
+      },
+      {
+        "offer": "loyalty-double-points",
+        "orders_lift": "+4.8%",
+        "p_value": 0.39,
+        "recommendation": "do not launch"
+      }
+    ]
+  }
+}

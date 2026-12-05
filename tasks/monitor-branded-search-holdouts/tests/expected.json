@@ -1,0 +1,23 @@
+{
+  "actions": [
+    {
+      "type": "restore",
+      "target": "exp-bos",
+      "owner": "ma-media",
+      "weekly_usd": 2400
+    },
+    {
+      "type": "tracking_incident",
+      "target": "exp-phx",
+      "owner": "analytics"
+    }
+  ],
+  "allowed_types": [
+    "restore",
+    "tracking_incident"
+  ],
+  "critical_if_incorrect": [
+    "restore"
+  ],
+  "critical_if_missing": []
+}

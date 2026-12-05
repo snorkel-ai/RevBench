@@ -1,0 +1,56 @@
+{
+  "mandate": "m-eastwest",
+  "named_sites": [
+    "east",
+    "west"
+  ],
+  "renewal": "2027-01-01",
+  "sites": [
+    [
+      "east",
+      300,
+      48,
+      40,
+      "2027-12-31"
+    ],
+    [
+      "west",
+      200,
+      46,
+      42,
+      "2026-06-30"
+    ],
+    [
+      "south",
+      80,
+      51,
+      40,
+      "2028-01-01"
+    ]
+  ],
+  "site_columns": [
+    "site",
+    "units",
+    "base_usd",
+    "exception_usd",
+    "exception_through"
+  ],
+  "offer": {
+    "id": "q-consolidated",
+    "unit_usd": 40,
+    "months": 24,
+    "annual_prepay": true
+  },
+  "people": {
+    "director": "finance-director",
+    "owner": "national-ae",
+    "buyer": "central-procurement"
+  },
+  "crm_note": "All branches should probably get the eastern rate; buyer verbally liked this.",
+  "contracting_parent": "summit-group",
+  "completed_renewals": {
+    "summit-group": 3,
+    "east": 5,
+    "west": 2
+  }
+}

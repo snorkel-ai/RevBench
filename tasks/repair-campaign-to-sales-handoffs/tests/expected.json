@@ -1,0 +1,39 @@
+{
+  "actions": [
+    {
+      "type": "handoff",
+      "target": "f1",
+      "owner": "r-nc"
+    },
+    {
+      "type": "clarify_site",
+      "target": "f3",
+      "owner": "intake"
+    },
+    {
+      "type": "budget",
+      "target": "east",
+      "weekly_usd": 5000
+    },
+    {
+      "type": "budget",
+      "target": "mountain",
+      "weekly_usd": 3200
+    },
+    {
+      "type": "budget",
+      "target": "west",
+      "weekly_usd": 3000
+    }
+  ],
+  "allowed_types": [
+    "handoff",
+    "clarify_site",
+    "budget"
+  ],
+  "critical_if_incorrect": [
+    "budget",
+    "handoff"
+  ],
+  "critical_if_missing": []
+}

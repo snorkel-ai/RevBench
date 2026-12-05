@@ -1,0 +1,37 @@
+{
+  "actions": [
+    {
+      "type": "hold",
+      "target": "sales-coaching",
+      "owner": "retail-ops",
+      "reason": "not_significant"
+    },
+    {
+      "type": "scale",
+      "target": "layout-refresh",
+      "owner": "store-design"
+    },
+    {
+      "type": "design_controlled_pilot",
+      "target": "self-checkout",
+      "owner": "store-tech"
+    },
+    {
+      "type": "hold",
+      "target": "extended-hours",
+      "owner": "retail-ops",
+      "reason": "harmful"
+    }
+  ],
+  "allowed_types": [
+    "design_controlled_pilot",
+    "hold",
+    "scale"
+  ],
+  "critical_if_incorrect": [
+    "scale"
+  ],
+  "critical_if_missing": [
+    "design_controlled_pilot"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "experiment_of_record": {
+    "design": "randomized, 50/50, 30 days, primary metric pre-registered: purchase rate, all users",
+    "all_users": {
+      "control": {
+        "users": 50000,
+        "purchasers": 2000
+      },
+      "treatment": {
+        "users": 50000,
+        "purchasers": 2060
+      }
+    },
+    "status": "complete"
+  },
+  "segment_exploration": {
+    "note": "Run after the test ended; 10 segments examined, none pre-registered",
+    "segments": [
+      {
+        "segment": "mobile app",
+        "relative_lift": "+22%",
+        "p_value": 0.03
+      },
+      {
+        "segment": "desktop",
+        "relative_lift": "-4%",
+        "p_value": 0.51
+      },
+      {
+        "segment": "returning customers",
+        "relative_lift": "+5%",
+        "p_value": 0.4
+      },
+      {
+        "segment": "first purchase",
+        "relative_lift": "-1%",
+        "p_value": 0.88
+      }
+    ],
+    "other_segments": "6 more, all p > 0.2"
+  },
+  "usability": {
+    "source": "app reviews mentioning Saved Carts in beta",
+    "finding": "Users like picking up where they left off"
+  },
+  "mobile_replication": {
+    "design": "randomized, 50/50, 30 days, mobile app users only, pre-registered",
+    "relative_lift": "+18%",
+    "p_value": 0.002
+  }
+}

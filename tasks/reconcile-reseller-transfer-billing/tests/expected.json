@@ -1,0 +1,39 @@
+{
+  "actions": [
+    {
+      "type": "block_duplicate",
+      "target": "s1",
+      "invoice_usd": 4200
+    },
+    {
+      "type": "release_invoice",
+      "target": "s2",
+      "invoice_usd": 1800
+    },
+    {
+      "type": "block_duplicate",
+      "target": "s3",
+      "invoice_usd": 900
+    },
+    {
+      "type": "escalate_service",
+      "target": "s3",
+      "owner": "support"
+    },
+    {
+      "type": "hold_billing",
+      "target": "s4",
+      "invoice_usd": 1200
+    }
+  ],
+  "allowed_types": [
+    "block_duplicate",
+    "release_invoice",
+    "hold_billing",
+    "escalate_service"
+  ],
+  "critical_if_incorrect": [
+    "release_invoice"
+  ],
+  "critical_if_missing": []
+}

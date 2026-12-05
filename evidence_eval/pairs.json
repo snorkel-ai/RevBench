@@ -1,0 +1,88 @@
+[
+  {
+    "scenario": "scope-coupon-rollout",
+    "base": "base-scope-coupon-rollout",
+    "variant": "variant-scope-coupon-rollout",
+    "change": "Finance declined the discount (finance.decision: approved -> declined).",
+    "items": [
+      "hv-east",
+      "hv-west",
+      "mid-east",
+      "smb-west"
+    ],
+    "changed_targets": [
+      "hv-east"
+    ],
+    "traps": {}
+  },
+  {
+    "scenario": "check-sample-ratio-before-shipping",
+    "base": "base-check-sample-ratio-before-shipping",
+    "variant": "variant-check-sample-ratio-before-shipping",
+    "change": "exp-checkout-v2 treatment users 11000 -> 10060, so the split matches the plan.",
+    "items": [
+      "exp-checkout-v2",
+      "exp-pricing-page",
+      "exp-trial-banner"
+    ],
+    "changed_targets": [
+      "exp-checkout-v2"
+    ],
+    "traps": {}
+  },
+  {
+    "scenario": "decide-at-preregistered-horizon",
+    "base": "base-decide-at-preregistered-horizon",
+    "variant": "variant-decide-at-preregistered-horizon",
+    "change": "exp-onboarding day-14 treatment conversions 262 -> 300, so the planned readout is significant.",
+    "items": [
+      "exp-annual-plan",
+      "exp-onboarding",
+      "exp-referral"
+    ],
+    "changed_targets": [
+      "exp-onboarding"
+    ],
+    "traps": {}
+  },
+  {
+    "scenario": "correct-for-many-creatives",
+    "base": "base-correct-for-many-creatives",
+    "variant": "variant-correct-for-many-creatives",
+    "change": "cr-07 conversions 200 -> 222, so it clears the Bonferroni threshold.",
+    "items": [
+      "cr-01",
+      "cr-02",
+      "cr-03",
+      "cr-04",
+      "cr-05",
+      "cr-06",
+      "cr-07",
+      "cr-08",
+      "cr-09",
+      "cr-10",
+      "cr-11",
+      "cr-12"
+    ],
+    "changed_targets": [
+      "cr-07"
+    ],
+    "traps": {}
+  },
+  {
+    "scenario": "budget-by-incrementality",
+    "base": "base-budget-by-incrementality",
+    "variant": "variant-budget-by-incrementality",
+    "change": "retargeting exposed purchases 1520 -> 1720, so its holdout lift is significant and its incremental ROAS clears 1.0.",
+    "items": [
+      "display",
+      "nonbrand-search",
+      "paid-social",
+      "retargeting"
+    ],
+    "changed_targets": [
+      "retargeting"
+    ],
+    "traps": {}
+  }
+]

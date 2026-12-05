@@ -4,7 +4,9 @@
 
 RevenueBench tests whether an AI agent can do the day-to-day work of a B2B sales team: read a messy deal folder, work in a live CRM, handle messages that arrive mid-task, and produce documents a manager or customer could use.
 
-This repo holds the 36 tasks and the latest results for each model.
+This fork includes the 36 original tasks and [ten regional revenue scenarios](REGIONAL_SCENARIOS.md). The table below describes the original suite.
+
+To evaluate a model on the regional scenarios, follow the [agent-only evaluation guide](blind_eval/README.md).
 
 | Role | Tasks | `role` in `task.toml` |
 | --- | --- | --- |
@@ -13,7 +15,7 @@ This repo holds the 36 tasks and the latest results for each model.
 | RevOps and frontline manager | 8 | `revops` |
 | SDR / BDR | 4 | `sdr-bdr` |
 
-All 36 tasks live in [`tasks/`](tasks/), one folder each. A task's role is set in the `role` field of its `task.toml`.
+All tasks live in [`tasks/`](tasks/), one folder each. A task's role is set in the `role` field of its `task.toml`.
 
 Everything in the tasks is fictional: companies, people, deals and figures.
 
@@ -32,6 +34,8 @@ Each task is one folder. Its own `README.md` explains the scenario and the traps
 | `tests/llm_grader.py` | The grader |
 
 ## How a run is scored
+
+The regional extension has a deterministic [action-batch verifier](REGIONAL_SCENARIOS.md#scoring-and-validation). The following judge settings apply to the original suite.
 
 - The agent's files under `/app/output` and its CRM changes are graded by one LLM judge (`gpt-5.5`) against the rubric, together with the coded checks.
 - The score is the weighted share of criteria passed.

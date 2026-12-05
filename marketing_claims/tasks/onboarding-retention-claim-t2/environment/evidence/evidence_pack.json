@@ -1,0 +1,15 @@
+{
+  "analysis_of_record": {
+    "source": "randomized test, stratified by ramp period (allocation changed from 50% to 10% when the promotion ended)",
+    "estimate": "30-day retention +1.2% relative, 95% interval -8% to +11%, p = 0.79",
+    "conclusion": "no detectable effect on retention"
+  },
+  "growth_dashboard": {
+    "source": "all periods pooled",
+    "headline": "New onboarding: +76% 30-day retention"
+  },
+  "qualitative": {
+    "source": "usability sessions, 24 participants",
+    "finding": "Participants finished setup without help; median setup time 6 minutes"
+  }
+}

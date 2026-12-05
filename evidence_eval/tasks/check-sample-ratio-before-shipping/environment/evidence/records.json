@@ -1,0 +1,44 @@
+{
+  "dashboard_note": "exp-checkout-v2 is our biggest win of the quarter (+16% conversion). Ship it.",
+  "experiments": [
+    {
+      "id": "exp-checkout-v2",
+      "owner": "growth-web",
+      "planned_treatment_share": 0.5,
+      "control": {
+        "users": 10000,
+        "conversions": 500
+      },
+      "treatment": {
+        "users": 11000,
+        "conversions": 640
+      }
+    },
+    {
+      "id": "exp-pricing-page",
+      "owner": "growth-web",
+      "planned_treatment_share": 0.5,
+      "control": {
+        "users": 10050,
+        "conversions": 500
+      },
+      "treatment": {
+        "users": 9950,
+        "conversions": 590
+      }
+    },
+    {
+      "id": "exp-trial-banner",
+      "owner": "lifecycle",
+      "planned_treatment_share": 0.5,
+      "control": {
+        "users": 10000,
+        "conversions": 400
+      },
+      "treatment": {
+        "users": 10010,
+        "conversions": 420
+      }
+    }
+  ]
+}

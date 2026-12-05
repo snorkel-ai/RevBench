@@ -1,0 +1,16 @@
+{
+  "allowed": {
+    "%": [
+      20.0,
+      4.5,
+      5.4
+    ],
+    "x": [],
+    "$": []
+  },
+  "require_any": {},
+  "qualifier": {
+    "value": 20.0,
+    "pattern": "first\\s+week|launch\\s+week|week\\s+one|week\\s+1\\b|first\\s+7\\s+days"
+  }
+}

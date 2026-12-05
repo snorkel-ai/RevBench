@@ -1,0 +1,56 @@
+{
+  "campaign": "nc-search",
+  "service_map": {
+    "NC": "raleigh-ae",
+    "SC": "charleston-ae"
+  },
+  "leads": [
+    [
+      "l1",
+      "NJ",
+      "NY",
+      "NC",
+      "NC"
+    ],
+    [
+      "l2",
+      "NC",
+      "NC",
+      "NC",
+      "VA"
+    ],
+    [
+      "l3",
+      "DC",
+      "NC",
+      "NC",
+      null
+    ],
+    [
+      "l4",
+      "GA",
+      "GA",
+      "NC",
+      "SC"
+    ],
+    [
+      "l5",
+      "NC",
+      "NC",
+      "NC",
+      "TN"
+    ]
+  ],
+  "columns": [
+    "lead",
+    "session_ip_state",
+    "hq_state",
+    "ads_state",
+    "verified_install_state"
+  ],
+  "repeat_sessions": [
+    "l1",
+    "l1",
+    "l2"
+  ]
+}

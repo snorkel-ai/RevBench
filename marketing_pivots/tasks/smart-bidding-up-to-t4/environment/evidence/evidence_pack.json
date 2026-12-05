@@ -1,0 +1,14 @@
+{
+  "experiment_of_record": {
+    "design": "randomized, 360 advertiser accounts after pre-registered exclusions, 12 weeks",
+    "return_on_ad_spend": {
+      "relative_lift": "+7%",
+      "ci_95": "-1% to +15%",
+      "p_value": 0.08
+    }
+  },
+  "case_study": {
+    "source": "best-performing single account in the test",
+    "relative_lift": "+35%"
+  }
+}

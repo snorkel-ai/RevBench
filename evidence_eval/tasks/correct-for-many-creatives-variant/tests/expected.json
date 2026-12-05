@@ -1,0 +1,17 @@
+{
+  "actions": [
+    {
+      "type": "promote",
+      "target": "cr-07",
+      "owner": "brand-studio"
+    }
+  ],
+  "allowed_types": [
+    "confirmation_test",
+    "promote"
+  ],
+  "critical_if_incorrect": [
+    "promote"
+  ],
+  "critical_if_missing": []
+}

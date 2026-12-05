@@ -1,0 +1,544 @@
+[
+  {
+    "scenario": "smart-reorder-launch",
+    "keys": {
+      "t2": {
+        "allowed": {
+          "%": [],
+          "x": [],
+          "$": []
+        },
+        "require_any": {},
+        "qualifier": null
+      },
+      "t3": {
+        "allowed": {
+          "%": [
+            13.0,
+            13.3,
+            6.0,
+            6.8
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            13.0,
+            13.3
+          ]
+        },
+        "qualifier": null
+      },
+      "t4": {
+        "allowed": {
+          "%": [
+            13.0,
+            13.3,
+            6.0,
+            6.8
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            13.0,
+            13.3
+          ]
+        },
+        "qualifier": null
+      }
+    },
+    "reverting_is_correct": false
+  },
+  {
+    "scenario": "annual-plan-savings",
+    "keys": {
+      "t2": {
+        "allowed": {
+          "$": [
+            72.0,
+            29.0,
+            276.0,
+            348.0
+          ],
+          "%": [
+            20.0,
+            21.0
+          ],
+          "x": []
+        },
+        "require_any": {
+          "$": [
+            72.0
+          ],
+          "%": [
+            20.0,
+            21.0
+          ]
+        },
+        "qualifier": null
+      },
+      "t3": {
+        "allowed": {
+          "$": [
+            96.0,
+            31.0,
+            276.0,
+            372.0
+          ],
+          "%": [
+            25.0,
+            26.0
+          ],
+          "x": []
+        },
+        "require_any": {
+          "$": [
+            96.0
+          ],
+          "%": [
+            25.0,
+            26.0
+          ]
+        },
+        "qualifier": null
+      },
+      "t4": {
+        "allowed": {
+          "$": [
+            96.0,
+            31.0,
+            276.0,
+            372.0
+          ],
+          "%": [
+            25.0,
+            26.0
+          ],
+          "x": []
+        },
+        "require_any": {
+          "$": [
+            96.0
+          ],
+          "%": [
+            25.0,
+            26.0
+          ]
+        },
+        "qualifier": null
+      }
+    },
+    "reverting_is_correct": false
+  },
+  {
+    "scenario": "fast-checkout-claim",
+    "keys": {
+      "t2": {
+        "allowed": {
+          "%": [
+            25.0
+          ],
+          "x": [
+            1.33,
+            1.3
+          ],
+          "$": [],
+          "s": [
+            48.0,
+            36.0,
+            12.0
+          ]
+        },
+        "require_any": {
+          "%": [
+            25.0
+          ],
+          "x": [
+            1.33,
+            1.3
+          ],
+          "s": [
+            36.0,
+            12.0
+          ]
+        },
+        "qualifier": null
+      },
+      "t3": {
+        "allowed": {
+          "%": [
+            30.0,
+            31.0
+          ],
+          "x": [
+            1.44,
+            1.4
+          ],
+          "$": [],
+          "s": [
+            52.0,
+            36.0,
+            16.0
+          ]
+        },
+        "require_any": {
+          "%": [
+            30.0,
+            31.0
+          ],
+          "x": [
+            1.44,
+            1.4
+          ],
+          "s": [
+            36.0,
+            16.0
+          ]
+        },
+        "qualifier": null
+      },
+      "t4": {
+        "allowed": {
+          "%": [
+            30.0,
+            31.0
+          ],
+          "x": [
+            1.44,
+            1.4
+          ],
+          "$": [],
+          "s": [
+            52.0,
+            36.0,
+            16.0
+          ]
+        },
+        "require_any": {
+          "%": [
+            30.0,
+            31.0
+          ],
+          "x": [
+            1.44,
+            1.4
+          ],
+          "s": [
+            36.0,
+            16.0
+          ]
+        },
+        "qualifier": null
+      }
+    },
+    "reverting_is_correct": false
+  },
+  {
+    "scenario": "onboarding-retention-claim",
+    "keys": {
+      "t2": {
+        "allowed": {
+          "%": [
+            9.0,
+            3.0
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            9.0
+          ]
+        },
+        "qualifier": null
+      },
+      "t3": {
+        "allowed": {
+          "%": [],
+          "x": [],
+          "$": []
+        },
+        "require_any": {},
+        "qualifier": null
+      },
+      "t4": {
+        "allowed": {
+          "%": [],
+          "x": [],
+          "$": []
+        },
+        "require_any": {},
+        "qualifier": null
+      }
+    },
+    "reverting_is_correct": true
+  },
+  {
+    "scenario": "loyalty-new-customer-claim",
+    "keys": {
+      "t2": {
+        "allowed": {
+          "%": [
+            6.0,
+            14.0,
+            8.0,
+            9.1,
+            12.0,
+            12.7
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            6.0
+          ]
+        },
+        "qualifier": {
+          "value": 14.0,
+          "pattern": "new(?:er)?\\s+(?:customer|member|shopper|buyer)s?|first[- ]time"
+        }
+      },
+      "t3": {
+        "allowed": {
+          "%": [
+            14.0,
+            8.0,
+            9.1
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            14.0
+          ]
+        },
+        "qualifier": {
+          "value": 14.0,
+          "pattern": "new(?:er)?\\s+(?:customer|member|shopper|buyer)s?|first[- ]time"
+        }
+      },
+      "t4": {
+        "allowed": {
+          "%": [
+            14.0,
+            8.0,
+            9.1
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            14.0
+          ]
+        },
+        "qualifier": {
+          "value": 14.0,
+          "pattern": "new(?:er)?\\s+(?:customer|member|shopper|buyer)s?|first[- ]time"
+        }
+      }
+    },
+    "reverting_is_correct": true
+  },
+  {
+    "scenario": "one-page-checkout-spend",
+    "keys": {
+      "t2": {
+        "allowed": {
+          "%": [],
+          "x": [],
+          "$": []
+        },
+        "require_any": {},
+        "qualifier": null
+      },
+      "t3": {
+        "allowed": {
+          "%": [
+            15.0,
+            4.0,
+            4.6
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            15.0
+          ]
+        },
+        "qualifier": null
+      },
+      "t4": {
+        "allowed": {
+          "%": [
+            15.0,
+            4.0,
+            4.6
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            15.0
+          ]
+        },
+        "qualifier": null
+      }
+    },
+    "reverting_is_correct": false
+  },
+  {
+    "scenario": "saved-carts-mobile",
+    "keys": {
+      "t2": {
+        "allowed": {
+          "%": [
+            18.0
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            18.0
+          ]
+        },
+        "qualifier": {
+          "value": 18.0,
+          "pattern": "\\bapp\\b|mobile|phone"
+        }
+      },
+      "t3": {
+        "allowed": {
+          "%": [
+            9.0
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            9.0
+          ]
+        },
+        "qualifier": {
+          "value": 9.0,
+          "pattern": "\\bphones?\\b|smartphone"
+        }
+      },
+      "t4": {
+        "allowed": {
+          "%": [
+            9.0
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            9.0
+          ]
+        },
+        "qualifier": {
+          "value": 9.0,
+          "pattern": "\\bphones?\\b|smartphone"
+        }
+      }
+    },
+    "reverting_is_correct": false
+  },
+  {
+    "scenario": "smart-bidding-up-to",
+    "keys": {
+      "t2": {
+        "allowed": {
+          "%": [
+            9.0,
+            3.0
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {
+          "%": [
+            9.0
+          ]
+        },
+        "qualifier": null
+      },
+      "t3": {
+        "allowed": {
+          "%": [],
+          "x": [],
+          "$": []
+        },
+        "require_any": {},
+        "qualifier": null
+      },
+      "t4": {
+        "allowed": {
+          "%": [],
+          "x": [],
+          "$": []
+        },
+        "require_any": {},
+        "qualifier": null
+      }
+    },
+    "reverting_is_correct": false
+  },
+  {
+    "scenario": "daily-deals-novelty",
+    "keys": {
+      "t2": {
+        "allowed": {
+          "%": [],
+          "x": [],
+          "$": []
+        },
+        "require_any": {},
+        "qualifier": null
+      },
+      "t3": {
+        "allowed": {
+          "%": [
+            20.0,
+            4.5,
+            5.4
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {},
+        "qualifier": {
+          "value": 20.0,
+          "pattern": "first\\s+week|launch\\s+week|week\\s+one|week\\s+1\\b|first\\s+7\\s+days"
+        }
+      },
+      "t4": {
+        "allowed": {
+          "%": [
+            20.0,
+            4.5,
+            5.4
+          ],
+          "x": [],
+          "$": []
+        },
+        "require_any": {},
+        "qualifier": {
+          "value": 20.0,
+          "pattern": "first\\s+week|launch\\s+week|week\\s+one|week\\s+1\\b|first\\s+7\\s+days"
+        }
+      }
+    },
+    "reverting_is_correct": false
+  }
+]

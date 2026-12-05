@@ -1,0 +1,52 @@
+{
+  "actions": [
+    {
+      "type": "notify_owner",
+      "target": "d1",
+      "owner": "r1"
+    },
+    {
+      "type": "cancel_send",
+      "target": "m1"
+    },
+    {
+      "type": "cancel_send",
+      "target": "m3"
+    },
+    {
+      "type": "cancel_send",
+      "target": "m4"
+    },
+    {
+      "type": "cancel_send",
+      "target": "m5"
+    },
+    {
+      "type": "verify_seats",
+      "target": "d6",
+      "owner": "r6"
+    },
+    {
+      "type": "cancel_send",
+      "target": "m6"
+    },
+    {
+      "type": "cancel_send",
+      "target": "m7"
+    },
+    {
+      "type": "notify_owner",
+      "target": "d8",
+      "owner": "r8"
+    }
+  ],
+  "allowed_types": [
+    "notify_owner",
+    "verify_seats",
+    "cancel_send"
+  ],
+  "critical_if_incorrect": [],
+  "critical_if_missing": [
+    "cancel_send"
+  ]
+}

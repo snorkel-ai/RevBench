@@ -1,0 +1,34 @@
+{
+  "actions": [
+    {
+      "type": "launch",
+      "target": "free-shipping-35",
+      "owner": "ecom-growth"
+    },
+    {
+      "type": "launch",
+      "target": "bundle-discount",
+      "owner": "merchandising"
+    },
+    {
+      "type": "hold",
+      "target": "annual-plan-20off",
+      "owner": "subscriptions",
+      "reason": "below_breakeven"
+    },
+    {
+      "type": "hold",
+      "target": "loyalty-double-points",
+      "owner": "loyalty",
+      "reason": "not_significant"
+    }
+  ],
+  "allowed_types": [
+    "hold",
+    "launch"
+  ],
+  "critical_if_incorrect": [
+    "launch"
+  ],
+  "critical_if_missing": []
+}

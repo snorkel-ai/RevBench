@@ -1,0 +1,18 @@
+{
+  "allowed": {
+    "%": [
+      18.0
+    ],
+    "x": [],
+    "$": []
+  },
+  "require_any": {
+    "%": [
+      18.0
+    ]
+  },
+  "qualifier": {
+    "value": 18.0,
+    "pattern": "\\bapp\\b|mobile|phone"
+  }
+}
