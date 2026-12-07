@@ -299,8 +299,13 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+_COMMAND_OK = False
+
+
 def _mid_task_events() -> None:
     """Late messages (rb_events.py): delivered into /app and shown like an inbox notification."""
+    if not _COMMAND_OK or os.environ.get("RB_SKIP_EVENTS") == "1":
+        return
     try:
         sys.path.insert(0, "/opt/revenuebench")
         import rb_events
@@ -315,8 +320,11 @@ atexit.register(_mid_task_events)
 
 
 def main() -> int:
+    global _COMMAND_OK
     args = build_parser().parse_args()
-    return args.func(args)
+    rc = args.func(args)
+    _COMMAND_OK = rc == 0
+    return rc
 
 
 if __name__ == "__main__":

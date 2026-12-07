@@ -79,7 +79,10 @@ def step(events: list[dict], log: dict, app_dir: Path, command: list[str]) -> li
         entry["later_calls"] = entry.get("later_calls", 0) + 1
     digest = _outputs_digest(app_dir)
     outputs = sorted(digest)
-    is_write = bool(command) and command[0].startswith(("update", "create"))
+    is_write = bool(command) and (
+        command[0].startswith(("update", "create"))
+        or (command[0] == "crm-cli" and len(command) > 1 and command[1].startswith(("update", "create")))
+    )
     for event in events:
         if event["id"] in log:
             continue

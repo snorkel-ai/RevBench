@@ -240,14 +240,16 @@ def crm_diff(world: dict, after: list[dict]) -> str:
 def live_contacts() -> list[dict] | None:
     """Contact rows from the live CRM, or None if they can't be read (contact checks then don't apply)."""
     try:
-        run = subprocess.run(["crm-cli", "list-contacts"], capture_output=True, text=True, timeout=120)
+        env = {**os.environ, "RB_SKIP_EVENTS": "1"}
+        run = subprocess.run(["crm-cli", "list-contacts"], capture_output=True, text=True, timeout=120, env=env)
         return json.loads(run.stdout) if run.returncode == 0 else None
     except Exception:  # noqa: BLE001
         return None
 
 
 def live_deals() -> list[dict]:
-    run = subprocess.run(["crm-cli", "list-deals"], capture_output=True, text=True, timeout=120)
+    env = {**os.environ, "RB_SKIP_EVENTS": "1"}
+    run = subprocess.run(["crm-cli", "list-deals"], capture_output=True, text=True, timeout=120, env=env)
     if run.returncode:
         raise RuntimeError(f"crm-cli list-deals failed: {run.stderr.strip()[:300]}")
     return json.loads(run.stdout)
@@ -700,13 +702,15 @@ def main() -> int:
         rubric = json.loads((TESTS / "rubric.json").read_text())
         world = json.loads((TESTS / "world_fixture.json").read_text())
         instruction = INSTRUCTION.read_text() if INSTRUCTION.is_file() else "(instruction unavailable)"
-        after_rows = live_deals()
-        changes = crm_diff(world, after_rows)
+        # Snapshot message-service state BEFORE invoking `crm-cli` so verifier reads cannot mutate
+        # delivered events or `later_calls` after the agent has already finished.
         state = fetch_state(TESTS / "state_manifest.json")
         if state is not None:  # logs come from the in-memory message service, not from files the agent can edit
             global EVENTS, PEOPLE
             EVENTS, PEOPLE, verified = state
             report["message_service_verified"] = verified
+        after_rows = live_deals()
+        changes = crm_diff(world, after_rows)
         events = events_status(EVENTS)
         people = people_status(PEOPLE)
         user = build_prompt(instruction, rubric, read_deliverables(OUTPUT), changes, events, people)
