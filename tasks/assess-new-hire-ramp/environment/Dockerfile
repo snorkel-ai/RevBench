@@ -36,7 +36,8 @@ RUN python3 /opt/revenuebench/rb_events.py pack /tmp/rb-events /opt/revenuebench
 COPY rb_state.py rb_people.py inbox_hook.sh /opt/revenuebench/
 COPY state_key.txt /opt/revenuebench/state/key
 RUN chmod 0755 /opt/revenuebench/rb_events.py \
-    && ln -s /opt/revenuebench/rb_events.py /usr/local/bin/inbox \
+    && printf '#!/bin/sh\nif [ -n "${FAKETIME:-}" ] && [ -r /usr/local/lib/libfaketime.so.1 ]; then exec env LD_PRELOAD=/usr/local/lib/libfaketime.so.1 /opt/revenuebench/rb_events.py inbox "$@"; fi\nexec /opt/revenuebench/rb_events.py inbox "$@"\n' > /usr/local/bin/inbox \
+    && chmod 0755 /usr/local/bin/inbox \
     && ln -s /opt/revenuebench/inbox_hook.sh /etc/profile.d/rb_inbox.sh \
     && echo '. /opt/revenuebench/inbox_hook.sh' >> /etc/bash.bashrc
 ENV BASH_ENV=/opt/revenuebench/inbox_hook.sh
@@ -49,7 +50,9 @@ COPY WORKSPACE.md /app/WORKSPACE.md
 COPY entrypoint.sh /usr/local/bin/revenuebench-entrypoint
 
 RUN chmod 0755 /usr/local/bin/revenuebench-entrypoint /opt/revenuebench/crm_cli.py \
-    && ln -s /opt/revenuebench/crm_cli.py /usr/local/bin/crm-cli \
+    && ln -s /opt/revenuebench/crm_cli.py /opt/revenuebench/crm-cli \
+    && printf '#!/bin/sh\nif [ -n "${FAKETIME:-}" ] && [ -r /usr/local/lib/libfaketime.so.1 ]; then exec env LD_PRELOAD=/usr/local/lib/libfaketime.so.1 /opt/revenuebench/crm-cli "$@"; fi\nexec /opt/revenuebench/crm-cli "$@"\n' > /usr/local/bin/crm-cli \
+    && chmod 0755 /usr/local/bin/crm-cli \
     && mkdir -p /app/data /app/output
 
 # File dates: the deal folder's files carry a date just before the task's moment, not the image build date.
@@ -60,9 +63,10 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends faketime libfaketime tzdata \
     && rm -rf /var/lib/apt/lists/* \
     && ln -s "$(find /usr/lib -name libfaketime.so.1 | head -1)" /usr/local/lib/libfaketime.so.1
+RUN printf '#!/bin/sh\nif [ -n "${FAKETIME:-}" ] && [ -r /usr/local/lib/libfaketime.so.1 ]; then exec env LD_PRELOAD=/usr/local/lib/libfaketime.so.1 /bin/date "$@"; fi\nexec /bin/date "$@"\n' > /usr/local/bin/date \
+    && chmod 0755 /usr/local/bin/date
 ENV TZ=America/Chicago \
-    FAKETIME="@2026-11-16 09:15:00" \
-    LD_PRELOAD=/usr/local/lib/libfaketime.so.1
+    FAKETIME="@2026-11-16 09:15:00"
 
 WORKDIR /app
 

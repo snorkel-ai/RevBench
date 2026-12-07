@@ -1,6 +1,12 @@
 #!/bin/bash
 set -euo pipefail
 
+# Scope libfaketime to the CRM & message-service process tree (and wrapped workspace CLIs),
+# instead of setting global ENV LD_PRELOAD which breaks apt-get InRelease and outbound HTTPS TLS.
+if [ -n "${FAKETIME:-}" ] && [ -r /usr/local/lib/libfaketime.so.1 ]; then
+  export LD_PRELOAD=/usr/local/lib/libfaketime.so.1
+fi
+
 mkdir -p /app/data /app/output
 # File dates: folders created at container start carry the task's date, not the real one (the task clock does
 # not change the file times `ls -l` shows).
