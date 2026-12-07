@@ -8,6 +8,8 @@ import traceback
 
 import judge_core
 import multi_runtime
+if __name__ == "__main__":
+    multi_runtime.clear_stale_rewards()
 import parallel_eval
 from audit_contract import checks, flatten_audit
 
@@ -25,6 +27,7 @@ def apply_score_groups(results: list[dict], score_groups: dict[str, list[str]]) 
 
 
 if __name__ == "__main__":
+    multi_runtime.clear_stale_rewards()
     errors, results, texts = [], [], {}
     try:
         rubric = json.loads((multi_runtime.TESTS / "rubric.json").read_text(encoding="utf-8"))

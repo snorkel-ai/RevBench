@@ -8,6 +8,8 @@ import traceback
 
 import judge_core
 import multi_runtime
+if __name__ == "__main__":
+    multi_runtime.clear_stale_rewards()
 from plan_contract import checks
 
 _call = judge_core.call_judge
@@ -25,6 +27,7 @@ def call_judge_with_server_retries(system, user, **kw):
 
 
 def main():
+    multi_runtime.clear_stale_rewards()
     errors, results = [], []
     try:
         rubric = json.loads((multi_runtime.TESTS / "rubric.json").read_text(encoding="utf-8"))

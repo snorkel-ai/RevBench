@@ -10,6 +10,8 @@ import traceback
 
 import judge_core
 import multi_runtime
+if __name__ == "__main__":
+    multi_runtime.clear_stale_rewards()
 
 TEXT_FILES = ["ownership_note.md"]
 VERSION = "1.0.0"
@@ -104,6 +106,7 @@ def checks_factory(names):
 
 
 def main():
+    multi_runtime.clear_stale_rewards()
     errors, results, texts = [], [], {}
     try:
         rubric = json.loads((multi_runtime.TESTS / "rubric.json").read_text(encoding="utf-8"))

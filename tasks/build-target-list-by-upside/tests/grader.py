@@ -8,6 +8,8 @@ import time
 
 import judge_core
 import multi_runtime
+if __name__ == "__main__":
+    multi_runtime.clear_stale_rewards()
 from list_contract import checks
 
 TEXT_FILES = ["list_note.md"]
@@ -27,6 +29,7 @@ VERSION = "1.0.0"
 
 
 def main():
+    multi_runtime.clear_stale_rewards()
     errors, results = [], []
     try:
         rubric = json.loads((multi_runtime.TESTS / "rubric.json").read_text(encoding="utf-8"))

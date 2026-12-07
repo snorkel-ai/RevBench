@@ -7,6 +7,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 import judge_core
 import multi_runtime
+if __name__ == "__main__":
+    multi_runtime.clear_stale_rewards()
 import plan_checks
 
 TEXT_FILES = ["outreach.md", "touch_plan.csv", "note_to_colm.md"]

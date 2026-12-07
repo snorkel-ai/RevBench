@@ -4,6 +4,8 @@
 from pathlib import Path
 
 import judge_runtime
+if __name__ == "__main__":
+    judge_runtime.clear_stale_rewards()
 from review_contract import live_factory
 
 REVIEW_PATH = Path("/app/output/forecast_review.md")

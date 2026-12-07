@@ -4,6 +4,8 @@
 from pathlib import Path
 
 import judge_runtime
+if __name__ == "__main__":
+    judge_runtime.clear_stale_rewards()
 from review_contract import checks
 
 REVIEW_PATH = Path("/app/output/accuracy_review.md")

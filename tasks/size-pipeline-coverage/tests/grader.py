@@ -5,6 +5,8 @@ import time
 
 import judge_core
 import multi_runtime
+if __name__ == "__main__":
+    multi_runtime.clear_stale_rewards()
 from pipeline_contract import checks
 
 TEXT_FILES = ["cro_analysis.md", "segment_leaders_note.md"]

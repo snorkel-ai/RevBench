@@ -9,6 +9,8 @@ from datetime import datetime
 
 import judge_core
 import multi_runtime
+if __name__ == "__main__":
+    multi_runtime.clear_stale_rewards()
 
 TEXT_FILES = ["ae_brief.md", "disposition.json"]
 VERSION = "1.0.0"

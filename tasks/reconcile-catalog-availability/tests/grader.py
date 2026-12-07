@@ -8,12 +8,15 @@ import traceback
 
 import judge_core
 import multi_runtime
+if __name__ == "__main__":
+    multi_runtime.clear_stale_rewards()
 from contract import TEXT_FILES, checks
 
 VERSION = "1.0.0"
 
 
 def main() -> None:
+    multi_runtime.clear_stale_rewards()
     errors: list = []
     texts: dict = {}
     results: list = []
